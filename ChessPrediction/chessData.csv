@@ -1,0 +1,2 @@
+
+    gameId  , isWhite , Elo , currentGame , isBlack , oppenentElo  , isPlayingagainstSearchedOppent ,  isWhiteTour ,  isPlayingagainstSearchedOppent  , isBlackPosition , chanceToWin ,   Tournament , moveNumber , dateOfTournamnet , hasWineed , hasLosed , isDraw , hasInClcok , oppenentHasInClcok , originalClockTime  , incrementalTime , TimeTaked , movePlayed

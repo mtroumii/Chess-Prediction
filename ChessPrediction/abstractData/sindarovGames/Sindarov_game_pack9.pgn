@@ -1,0 +1,645 @@
+[Event "January 21 Late 2025"]
+[Date "2025.01.21"]
+[Round "4"]
+[White "Szpar, Milosz"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "3"]
+[TimeControl "180+1"]
+[WhiteFideId "1184989"]
+[BlackFideId "14205483"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[WhiteElo "2939"]
+[BlackElo "3148"]
+[WhiteTeam "POL"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:15"]
+[BlackClock "0:00:01"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:03:00]}  c5 {[%clk 0:02:58]} 2. c3 {[%clk 0:03:00]}  d5 {[%clk 0:02:52]} 3. exd5 {[%clk 0:03:01]}  Qxd5 {[%clk 0:02:52]} 4. d4 {[%clk 0:03:01]}  g6 {[%clk 0:02:53]} 5. Nf3 {[%clk 0:03:00]}  Bg7 {[%clk 0:02:53]} 6. Na3 {[%clk 0:02:58]}  cxd4 {[%clk 0:02:38]} 7. Nb5 {[%clk 0:02:57]}  Na6 {[%clk 0:02:22]} 8. Nbxd4 {[%clk 0:02:57]}  Nf6 {[%clk 0:02:23]} 9. Bb5+ {[%clk 0:02:56]}  Bd7 {[%clk 0:02:22]} 10. Bxa6 {[%clk 0:02:56]}  bxa6 {[%clk 0:02:19]} 11. O-O {[%clk 0:02:57]}  O-O {[%clk 0:02:19]} 12. Re1 {[%clk 0:02:57]}  Rfe8 {[%clk 0:02:08]} 13. Ne5 {[%clk 0:02:41]}  Rad8 {[%clk 0:02:05]} 14. Qb3 {[%clk 0:02:13]}  Bb5 {[%clk 0:01:37]} 15. Bg5 {[%clk 0:01:45]}  Ne4 {[%clk 0:01:26]} 16. Qxd5 {[%clk 0:01:07]}  Rxd5 {[%clk 0:01:26]} 17. Rxe4 {[%clk 0:01:08]}  Bxe5 {[%clk 0:01:25]} 18. Nf3 {[%clk 0:00:56]}  Bg7 {[%clk 0:00:33]} 19. c4 {[%clk 0:00:49]}  Rxg5 {[%clk 0:00:31]} 20. Nxg5 {[%clk 0:00:50]}  Bc6 {[%clk 0:00:32]} 21. Re2 {[%clk 0:00:50]}  a5 {[%clk 0:00:16]} 22. Rd1 {[%clk 0:00:47]}  a4 {[%clk 0:00:14]} 23. Nf3 {[%clk 0:00:45]}  Rb8 {[%clk 0:00:05]} 24. Nd4 {[%clk 0:00:31]}  Ba8 {[%clk 0:00:02]} 25. Rxe7 {[%clk 0:00:28]}  Rd8 {[%clk 0:00:02]} 26. Rde1 {[%clk 0:00:23]}  Kf8 {[%clk 0:00:02]} 27. Nf3 {[%clk 0:00:17]}  Bf6 {[%clk 0:00:01]} 28. R7e2 {[%clk 0:00:16]}  Bxf3 {[%clk 0:00:01]} 29. gxf3 {[%clk 0:00:16]}  Rd3 {[%clk 0:00:02]} 30. Kg2 {[%clk 0:00:16]}  h5 {[%clk 0:00:02]} 31. Rc2 {[%clk 0:00:16]}  Bd4 {[%clk 0:00:02]} 32. Ree2 {[%clk 0:00:15]}  Bc5 {[%clk 0:00:01]} 33. Red2 {[%clk 0:00:15]} 1-0
+
+
+
+
+
+[Event "January 21 Late 2025"]
+[Date "2025.01.21"]
+[Round "8"]
+[White "Yoo, Christopher Woojin"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "4"]
+[TimeControl "180+1"]
+[WhiteFideId "30909694"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3027"]
+[BlackElo "3144"]
+[WhiteTeam "USA"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:04"]
+[BlackClock "0:00:00"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:03:00]}  c5 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:03:01]}  e6 {[%clk 0:03:00]} 3. c3 {[%clk 0:02:59]}  d5 {[%clk 0:03:00]} 4. exd5 {[%clk 0:02:59]}  exd5 {[%clk 0:03:01]} 5. Bb5+ {[%clk 0:02:58]}  Nc6 {[%clk 0:02:53]} 6. O-O {[%clk 0:02:57]}  Bd6 {[%clk 0:02:53]} 7. d4 {[%clk 0:02:55]}  Ne7 {[%clk 0:02:54]} 8. dxc5 {[%clk 0:02:54]}  Bxc5 {[%clk 0:02:54]} 9. Nbd2 {[%clk 0:02:54]}  O-O {[%clk 0:02:51]} 10. Nb3 {[%clk 0:02:54]}  Bb6 {[%clk 0:02:51]} 11. h3 {[%clk 0:02:49]}  a6 {[%clk 0:02:45]} 12. Bd3 {[%clk 0:02:48]}  Nf5 {[%clk 0:02:45]} 13. Bf4 {[%clk 0:02:47]}  Qf6 {[%clk 0:02:39]} 14. Qd2 {[%clk 0:02:46]}  h6 {[%clk 0:02:36]} 15. Rae1 {[%clk 0:02:44]}  Rd8 {[%clk 0:02:06]} 16. Ne5 {[%clk 0:02:42]}  Nh4 {[%clk 0:02:06]} 17. Nxc6 {[%clk 0:02:14]}  bxc6 {[%clk 0:01:59]} 18. Be5 {[%clk 0:02:12]}  Qg5 {[%clk 0:01:56]} 19. Qxg5 {[%clk 0:02:11]}  hxg5 {[%clk 0:01:57]} 20. Bd4 {[%clk 0:01:47]}  Bc7 {[%clk 0:01:57]} 21. Nc5 {[%clk 0:01:46]}  a5 {[%clk 0:01:57]} 22. Re2 {[%clk 0:01:40]}  Nf5 {[%clk 0:01:26]} 23. Rfe1 {[%clk 0:01:38]}  Kf8 {[%clk 0:01:25]} 24. Be5 {[%clk 0:01:34]}  Bb6 {[%clk 0:01:24]} 25. Na4 {[%clk 0:01:31]}  Ba7 {[%clk 0:01:11]} 26. Bc7 {[%clk 0:01:30]}  Bd7 {[%clk 0:00:56]} 27. Bxd8 {[%clk 0:01:26]}  Rxd8 {[%clk 0:00:57]} 28. Bxf5 {[%clk 0:01:05]}  Bxf5 {[%clk 0:00:58]} 29. Re7 {[%clk 0:00:59]}  Bb8 {[%clk 0:00:58]} 30. Rb7 {[%clk 0:00:56]}  g6 {[%clk 0:00:55]} 31. Nc5 {[%clk 0:00:51]}  Bd6 {[%clk 0:00:51]} 32. Nb3 {[%clk 0:00:52]}  a4 {[%clk 0:00:43]} 33. Nd4 {[%clk 0:00:51]}  Bd7 {[%clk 0:00:44]} 34. Nf3 {[%clk 0:00:50]}  c5 {[%clk 0:00:20]} 35. Nxg5 {[%clk 0:00:49]}  d4 {[%clk 0:00:20]} 36. cxd4 {[%clk 0:00:47]}  cxd4 {[%clk 0:00:21]} 37. Rd1 {[%clk 0:00:44]}  Be8 {[%clk 0:00:19]} 38. Rd3 {[%clk 0:00:41]}  Rc8 {[%clk 0:00:10]} 39. Kf1 {[%clk 0:00:26]}  Rc1+ {[%clk 0:00:04]} 40. Ke2 {[%clk 0:00:27]}  Rc2+ {[%clk 0:00:04]} 41. Kd1 {[%clk 0:00:27]}  Rxf2 {[%clk 0:00:04]} 42. Ne4 {[%clk 0:00:27]}  Bc6 {[%clk 0:00:02]} 43. Nxf2 {[%clk 0:00:23]}  Bxb7 {[%clk 0:00:03]} 44. Rxd4 {[%clk 0:00:24]}  Bc5 {[%clk 0:00:03]} 45. Rd7 {[%clk 0:00:16]}  Bxg2 {[%clk 0:00:03]} 46. Nd3 {[%clk 0:00:16]}  Be7 {[%clk 0:00:02]} 47. Nf4 {[%clk 0:00:09]}  Bf3+ {[%clk 0:00:01]} 48. Kd2 {[%clk 0:00:08]}  g5 {[%clk 0:00:02]} 49. Nd5 {[%clk 0:00:07]}  Bc5 {[%clk 0:00:02]} 50. Nf6 {[%clk 0:00:06]}  Kg7 {[%clk 0:00:00]} 51. Ng4 {[%clk 0:00:04]} 1-0
+
+
+
+
+
+[Event "Play-In | Swiss"]
+[Date "2025.02.17"]
+[Round "9"]
+[White "Esipenko, Andrey"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "12"]
+[TimeControl "600"]
+[WhiteFideId "24175439"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2683"]
+[BlackElo "2610"]
+[WhiteTeam "FID"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:51"]
+[BlackClock "0:00:20"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:09:56]}  c5 {[%clk 0:09:58]} 2. Nf3 {[%clk 0:09:54]}  e6 {[%clk 0:09:57]} 3. c3 {[%clk 0:09:47]}  d5 {[%clk 0:09:56]} 4. exd5 {[%clk 0:09:38]}  exd5 {[%clk 0:09:55]} 5. d4 {[%clk 0:09:37]}  Nc6 {[%clk 0:09:54]} 6. Bb5 {[%clk 0:09:35]}  Bd6 {[%clk 0:09:52]} 7. O-O {[%clk 0:09:30]}  Ne7 {[%clk 0:09:51]} 8. Re1 {[%clk 0:09:21]}  O-O {[%clk 0:09:49]} 9. dxc5 {[%clk 0:09:20]}  Bxc5 {[%clk 0:09:49]} 10. Be3 {[%clk 0:09:19]}  Bxe3 {[%clk 0:09:40]} 11. Rxe3 {[%clk 0:09:19]}  Qb6 {[%clk 0:09:36]} 12. Na3 {[%clk 0:08:52]}  Nf5 {[%clk 0:09:35]} 13. Re2 {[%clk 0:08:45]}  Rd8 {[%clk 0:09:27]} 14. Bd3 {[%clk 0:08:29]}  Nd6 {[%clk 0:09:11]} 15. h3 {[%clk 0:07:29]}  h6 {[%clk 0:09:07]} 16. Qd2 {[%clk 0:06:56]}  Be6 {[%clk 0:08:37]} 17. Qf4 {[%clk 0:06:52]}  Ne4 {[%clk 0:07:54]} 18. Nc4 {[%clk 0:06:22]}  Qc5 {[%clk 0:06:58]} 19. Nce5 {[%clk 0:06:18]}  Nxe5 {[%clk 0:06:57]} 20. Nxe5 {[%clk 0:06:18]}  Nf6 {[%clk 0:06:51]} 21. Nf3 {[%clk 0:06:13]}  Qd6 {[%clk 0:06:48]} 22. Qd4 {[%clk 0:06:00]}  a6 {[%clk 0:06:39]} 23. Rae1 {[%clk 0:05:57]}  Rac8 {[%clk 0:06:36]} 24. Qa7 {[%clk 0:05:31]}  Ra8 {[%clk 0:06:24]} 25. Qd4 {[%clk 0:05:24]}  Rac8 {[%clk 0:06:23]} 26. a3 {[%clk 0:04:57]}  Qc5 {[%clk 0:06:16]} 27. Qb4 {[%clk 0:04:49]}  Qc7 {[%clk 0:05:11]} 28. Nd4 {[%clk 0:04:44]}  Bd7 {[%clk 0:05:05]} 29. Nf5 {[%clk 0:03:29]}  Bxf5 {[%clk 0:04:35]} 30. Bxf5 {[%clk 0:03:28]}  Rb8 {[%clk 0:04:34]} 31. Re7 {[%clk 0:03:27]}  Qc6 {[%clk 0:04:00]} 32. Bc2 {[%clk 0:03:06]}  Re8 {[%clk 0:03:18]} 33. a4 {[%clk 0:02:25]}  Rxe7 {[%clk 0:02:23]} 34. Rxe7 {[%clk 0:02:24]}  b5 {[%clk 0:02:16]} 35. Bd3 {[%clk 0:02:18]}  Qb6 {[%clk 0:01:56]} 36. axb5 {[%clk 0:02:00]}  axb5 {[%clk 0:01:56]} 37. Re1 {[%clk 0:01:58]}  Rd8 {[%clk 0:01:39]} 38. Ra1 {[%clk 0:01:53]}  Rb8 {[%clk 0:01:31]} 39. Ra5 {[%clk 0:01:49]}  Qe6 {[%clk 0:01:27]} 40. Rxb5 {[%clk 0:01:48]}  Qe1+ {[%clk 0:01:26]} 41. Bf1 {[%clk 0:01:47]}  Rxb5 {[%clk 0:01:22]} 42. Qxb5 {[%clk 0:01:47]}  Ne4 {[%clk 0:01:14]} 43. Qe2 {[%clk 0:01:37]}  Qc1 {[%clk 0:01:14]} 44. c4 {[%clk 0:01:30]}  Nf6 {[%clk 0:00:43]} 45. cxd5 {[%clk 0:01:28]}  Qc5 {[%clk 0:00:43]} 46. Qe5 {[%clk 0:01:19]}  Qxd5 {[%clk 0:00:31]} 47. Qxd5 {[%clk 0:01:13]}  Nxd5 {[%clk 0:00:31]} 48. g3 {[%clk 0:01:13]}  Kf8 {[%clk 0:00:31]} 49. Kg2 {[%clk 0:01:13]}  Ke7 {[%clk 0:00:30]} 50. Kf3 {[%clk 0:01:12]}  Kd6 {[%clk 0:00:30]} 51. Bc4 {[%clk 0:01:09]}  Nb4 {[%clk 0:00:30]} 52. Ke4 {[%clk 0:01:06]}  f6 {[%clk 0:00:25]} 53. Kf5 {[%clk 0:01:05]}  Nc6 {[%clk 0:00:24]} 54. f4 {[%clk 0:00:58]}  Ne7+ {[%clk 0:00:23]} 55. Ke4 {[%clk 0:00:58]}  g5 {[%clk 0:00:22]} 56. b4 {[%clk 0:00:54]}  Nc6 {[%clk 0:00:21]} 57. b5 {[%clk 0:00:51]}  Ke7 {[%clk 0:00:20]} 1-0
+
+
+
+
+
+[Event "Play-In | Swiss"]
+[Date "2025.02.17"]
+[Round "5"]
+[White "Tabatabaei, M. Amin"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "6"]
+[TimeControl "600"]
+[WhiteFideId "12521213"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2715"]
+[BlackElo "2609"]
+[WhiteTeam "IRI"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:02"]
+[BlackClock "0:00:00"]
+[Variant "Standard"]
+
+1. d4 {[%clk 0:09:57]}  Nf6 {[%clk 0:09:59]} 2. c4 {[%clk 0:09:52]}  g6 {[%clk 0:09:50]} 3. g3 {[%clk 0:09:45]}  c5 {[%clk 0:09:49]} 4. dxc5 {[%clk 0:09:38]}  Na6 {[%clk 0:09:43]} 5. Bg2 {[%clk 0:09:36]}  Nxc5 {[%clk 0:09:37]} 6. Nc3 {[%clk 0:09:35]}  Bg7 {[%clk 0:09:37]} 7. Nh3 {[%clk 0:09:24]}  O-O {[%clk 0:09:16]} 8. O-O {[%clk 0:09:23]}  d6 {[%clk 0:09:15]} 9. Nf4 {[%clk 0:09:21]}  Bf5 {[%clk 0:09:14]} 10. Be3 {[%clk 0:08:53]}  Nce4 {[%clk 0:08:55]} 11. Nxe4 {[%clk 0:08:23]}  Bxe4 {[%clk 0:08:53]} 12. Bxe4 {[%clk 0:07:58]}  Nxe4 {[%clk 0:08:53]} 13. Qc2 {[%clk 0:07:56]}  Nf6 {[%clk 0:08:44]} 14. Rad1 {[%clk 0:07:53]}  Qc8 {[%clk 0:08:34]} 15. Qb3 {[%clk 0:07:30]}  Qc6 {[%clk 0:08:15]} 16. Rc1 {[%clk 0:06:35]}  Rfc8 {[%clk 0:08:04]} 17. Rfd1 {[%clk 0:06:31]}  b6 {[%clk 0:07:12]} 18. a4 {[%clk 0:06:28]}  Qe4 {[%clk 0:07:04]} 19. f3 {[%clk 0:06:13]}  Qf5 {[%clk 0:06:42]} 20. Qb5 {[%clk 0:05:59]}  Nd7 {[%clk 0:05:48]} 21. Nd5 {[%clk 0:04:20]}  Kf8 {[%clk 0:05:43]} 22. Bf2 {[%clk 0:04:03]}  Nc5 {[%clk 0:05:41]} 23. b4 {[%clk 0:03:24]}  Nb3 {[%clk 0:05:17]} 24. g4 {[%clk 0:03:00]}  Qe6 {[%clk 0:05:17]} 25. Rc2 {[%clk 0:02:59]}  h5 {[%clk 0:03:33]} 26. h3 {[%clk 0:02:58]}  Na1 {[%clk 0:03:11]} 27. Ra2 {[%clk 0:02:53]}  Nb3 {[%clk 0:03:10]} 28. a5 {[%clk 0:02:41]}  hxg4 {[%clk 0:02:24]} 29. hxg4 {[%clk 0:02:39]}  bxa5 {[%clk 0:02:13]} 30. Qa4 {[%clk 0:02:38]}  Nd4 {[%clk 0:02:10]} 31. Bxd4 {[%clk 0:02:31]}  Bxd4+ {[%clk 0:02:09]} 32. Rxd4 {[%clk 0:02:30]}  Qe5 {[%clk 0:02:09]} 33. Re4 {[%clk 0:02:07]}  Qg3+ {[%clk 0:02:06]} 34. Kf1 {[%clk 0:02:06]}  e6 {[%clk 0:02:03]} 35. Nf4 {[%clk 0:01:07]}  d5 {[%clk 0:01:58]} 36. Nxe6+ {[%clk 0:00:52]}  fxe6 {[%clk 0:01:34]} 37. Rd4 {[%clk 0:00:51]}  Ke7 {[%clk 0:01:24]} 38. Qxa5 {[%clk 0:00:41]}  Rh8 {[%clk 0:01:21]} 39. Qc5+ {[%clk 0:00:41]}  Kf7 {[%clk 0:01:19]} 40. Rxa7+ {[%clk 0:00:39]}  Rxa7 {[%clk 0:01:13]} 41. Qxa7+ {[%clk 0:00:38]}  Kf6 {[%clk 0:01:12]} 42. g5+ {[%clk 0:00:38]}  Qxg5 {[%clk 0:00:56]} 43. Rg4 {[%clk 0:00:34]}  Qc1+ {[%clk 0:00:56]} 44. Kf2 {[%clk 0:00:31]}  Rh2+ {[%clk 0:00:31]} 45. Rg2 {[%clk 0:00:31]}  Rxg2+ {[%clk 0:00:30]} 46. Kxg2 {[%clk 0:00:31]}  Qxc4 {[%clk 0:00:29]} 47. Qa1+ {[%clk 0:00:30]}  e5 {[%clk 0:00:25]} 48. Qb2 {[%clk 0:00:30]}  Qb5 {[%clk 0:00:25]} 49. Kf1 {[%clk 0:00:28]}  d4 {[%clk 0:00:23]} 50. Qa3 {[%clk 0:00:28]}  Qc4 {[%clk 0:00:20]} 51. Qb2 {[%clk 0:00:27]}  Qb5 {[%clk 0:00:20]} 52. Qb3 {[%clk 0:00:26]}  g5 {[%clk 0:00:19]} 53. Kf2 {[%clk 0:00:25]}  Qb6 {[%clk 0:00:17]} 54. b5 {[%clk 0:00:22]}  d3+ {[%clk 0:00:16]} 55. e3 {[%clk 0:00:22]}  Qd6 {[%clk 0:00:12]} 56. Ke1 {[%clk 0:00:21]}  e4 {[%clk 0:00:12]} 57. fxe4 {[%clk 0:00:18]}  d2+ {[%clk 0:00:11]} 58. Kd1 {[%clk 0:00:17]}  g4 {[%clk 0:00:11]} 59. Qb2+ {[%clk 0:00:15]}  Ke7 {[%clk 0:00:07]} 60. Qxd2 {[%clk 0:00:13]}  Qc5 {[%clk 0:00:06]} 61. Qd4 {[%clk 0:00:13]}  Qxb5 {[%clk 0:00:06]} 62. Ke1 {[%clk 0:00:12]}  Ke8 {[%clk 0:00:06]} 63. Qd5 {[%clk 0:00:11]}  Qb2 {[%clk 0:00:05]} 64. Kf1 {[%clk 0:00:10]}  Kf8 {[%clk 0:00:04]} 65. Qg5 {[%clk 0:00:09]}  Qc1+ {[%clk 0:00:03]} 66. Kf2 {[%clk 0:00:08]}  Qd2+ {[%clk 0:00:03]} 67. Kg3 {[%clk 0:00:08]}  Qe1+ {[%clk 0:00:03]} 68. Kxg4 {[%clk 0:00:07]}  Qg1+ {[%clk 0:00:03]} 69. Kf4 {[%clk 0:00:07]}  Qf1+ {[%clk 0:00:03]} 70. Ke5 {[%clk 0:00:07]}  Qb5+ {[%clk 0:00:03]} 71. Kf4 {[%clk 0:00:06]}  Qb6 {[%clk 0:00:03]} 72. Kg4 {[%clk 0:00:06]}  Qf6 {[%clk 0:00:02]} 73. Qf5 {[%clk 0:00:06]}  Kg7 {[%clk 0:00:01]} 74. Qxf6+ {[%clk 0:00:06]}  Kxf6 {[%clk 0:00:01]} 75. Kf4 {[%clk 0:00:06]}  Ke6 {[%clk 0:00:01]} 76. e5 {[%clk 0:00:05]}  Ke7 {[%clk 0:00:01]} 77. Ke4 {[%clk 0:00:05]}  Kf7 {[%clk 0:00:01]} 78. Kd4 {[%clk 0:00:05]}  Ke7 {[%clk 0:00:01]} 79. e4 {[%clk 0:00:05]}  Ke8 {[%clk 0:00:00]} 80. Kd5 {[%clk 0:00:05]}  Kd8 {[%clk 0:00:00]} 81. e6 {[%clk 0:00:05]}  Ke8 {[%clk 0:00:00]} 82. Ke5 {[%clk 0:00:05]}  Ke7 {[%clk 0:00:00]} 83. Kf5 {[%clk 0:00:04]}  Ke8 {[%clk 0:00:00]} 84. Kf6 {[%clk 0:00:04]}  Kf8 {[%clk 0:00:00]} 85. e7+ {[%clk 0:00:04]}  Ke8 {[%clk 0:00:00]} 86. e5 {[%clk 0:00:02]} 1-0
+
+
+
+
+
+[Event "February 18 Early 2025"]
+[Date "2025.02.18"]
+[Round "10"]
+[White "Bluebaum, Matthias"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "1"]
+[TimeControl "180+1"]
+[WhiteFideId "24651516"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3117"]
+[BlackElo "3131"]
+[WhiteTeam "GER"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:25"]
+[BlackClock "0:00:01"]
+[Variant "Standard"]
+
+1. d4 {[%clk 0:03:00]}  Nf6 {[%clk 0:03:00]} 2. c4 {[%clk 0:03:00]}  g6 {[%clk 0:03:01]} 3. Nc3 {[%clk 0:03:01]}  Bg7 {[%clk 0:03:01]} 4. e4 {[%clk 0:03:01]}  d6 {[%clk 0:03:02]} 5. Be2 {[%clk 0:03:02]}  O-O {[%clk 0:03:02]} 6. Nf3 {[%clk 0:03:03]}  c5 {[%clk 0:03:02]} 7. O-O {[%clk 0:03:03]}  cxd4 {[%clk 0:02:52]} 8. Nxd4 {[%clk 0:03:04]}  Nc6 {[%clk 0:02:53]} 9. Be3 {[%clk 0:03:03]}  Bd7 {[%clk 0:02:54]} 10. h3 {[%clk 0:03:04]}  a5 {[%clk 0:02:50]} 11. Qc2 {[%clk 0:02:53]}  Nxd4 {[%clk 0:02:33]} 12. Bxd4 {[%clk 0:02:54]}  a4 {[%clk 0:02:24]} 13. b4 {[%clk 0:02:32]}  axb3 {[%clk 0:02:18]} 14. axb3 {[%clk 0:02:33]}  Qc7 {[%clk 0:02:15]} 15. Bxf6 {[%clk 0:02:20]}  exf6 {[%clk 0:02:13]} 16. Nd5 {[%clk 0:02:20]}  Qc5 {[%clk 0:02:05]} 17. b4 {[%clk 0:02:01]}  Qd4 {[%clk 0:02:05]} 18. Rad1 {[%clk 0:01:59]}  Qe5 {[%clk 0:01:59]} 19. Nb6 {[%clk 0:01:43]}  Rad8 {[%clk 0:01:59]} 20. Nxd7 {[%clk 0:01:41]}  Rxd7 {[%clk 0:02:00]} 21. Rd5 {[%clk 0:01:41]}  Qe7 {[%clk 0:01:35]} 22. Rfd1 {[%clk 0:01:41]}  Re8 {[%clk 0:01:23]} 23. c5 {[%clk 0:01:16]}  Qxe4 {[%clk 0:01:20]} 24. Qxe4 {[%clk 0:00:52]}  Rxe4 {[%clk 0:01:21]} 25. Bb5 {[%clk 0:00:53]}  Rd8 {[%clk 0:01:21]} 26. Rxd6 {[%clk 0:00:53]}  Rc8 {[%clk 0:00:30]} 27. R6d4 {[%clk 0:00:50]}  Rxd4 {[%clk 0:00:27]} 28. Rxd4 {[%clk 0:00:51]}  Rc7 {[%clk 0:00:27]} 29. Rd8+ {[%clk 0:00:45]}  Bf8 {[%clk 0:00:28]} 30. Rb8 {[%clk 0:00:46]}  Kg7 {[%clk 0:00:20]} 31. Be2 {[%clk 0:00:43]}  Be7 {[%clk 0:00:07]} 32. Bf3 {[%clk 0:00:43]}  Rd7 {[%clk 0:00:06]} 33. Rxb7 {[%clk 0:00:25]}  Rxb7 {[%clk 0:00:05]} 34. Bxb7 {[%clk 0:00:26]}  f5 {[%clk 0:00:06]} 35. f4 {[%clk 0:00:26]}  Bf6 {[%clk 0:00:03]} 36. Kf1 {[%clk 0:00:26]}  Bc3 {[%clk 0:00:01]} 37. c6 {[%clk 0:00:25]} 1-0
+
+
+
+
+
+[Event "March 11 Late 2025"]
+[Date "2025.03.11"]
+[Round "3"]
+[White "Moroni, Luca Jr"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "6"]
+[TimeControl "180+1"]
+[WhiteFideId "865834"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2927"]
+[BlackElo "3149"]
+[WhiteTeam "ITA"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:11"]
+[BlackClock "0:00:01"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:03:00]}  Nf6 {[%clk 0:02:58]} 2. Nc3 {[%clk 0:03:00]}  g6 {[%clk 0:02:59]} 3. e4 {[%clk 0:02:59]}  c5 {[%clk 0:02:59]} 4. g3 {[%clk 0:02:58]}  Nc6 {[%clk 0:02:56]} 5. Bg2 {[%clk 0:02:57]}  Bg7 {[%clk 0:02:56]} 6. d3 {[%clk 0:02:58]}  d6 {[%clk 0:02:54]} 7. Nge2 {[%clk 0:02:58]}  O-O {[%clk 0:02:54]} 8. O-O {[%clk 0:02:59]}  a6 {[%clk 0:02:55]} 9. h3 {[%clk 0:02:58]}  Rb8 {[%clk 0:02:55]} 10. Be3 {[%clk 0:02:56]}  b5 {[%clk 0:02:52]} 11. b3 {[%clk 0:02:55]}  b4 {[%clk 0:02:47]} 12. Nd5 {[%clk 0:02:52]}  Nd7 {[%clk 0:02:25]} 13. Rc1 {[%clk 0:02:43]}  e6 {[%clk 0:02:24]} 14. Ndf4 {[%clk 0:02:42]}  a5 {[%clk 0:02:22]} 15. h4 {[%clk 0:02:40]}  a4 {[%clk 0:02:09]} 16. h5 {[%clk 0:02:37]}  axb3 {[%clk 0:02:02]} 17. axb3 {[%clk 0:02:36]}  Ra8 {[%clk 0:02:00]} 18. e5 {[%clk 0:02:14]}  Ndxe5 {[%clk 0:01:56]} 19. d4 {[%clk 0:02:15]}  cxd4 {[%clk 0:01:52]} 20. Nxd4 {[%clk 0:02:15]}  Bb7 {[%clk 0:01:46]} 21. Nb5 {[%clk 0:02:15]}  Na5 {[%clk 0:01:37]} 22. hxg6 {[%clk 0:01:51]}  hxg6 {[%clk 0:01:37]} 23. Nxd6 {[%clk 0:00:36]}  Bxg2 {[%clk 0:01:37]} 24. Kxg2 {[%clk 0:00:37]}  Nxb3 {[%clk 0:01:37]} 25. Rb1 {[%clk 0:00:37]}  Ra6 {[%clk 0:01:38]} 26. c5 {[%clk 0:00:30]}  Qa8+ {[%clk 0:01:26]} 27. f3 {[%clk 0:00:30]}  Ra2+ {[%clk 0:01:08]} 28. Kh3 {[%clk 0:00:25]}  Na5 {[%clk 0:00:36]} 29. Rxb4 {[%clk 0:00:24]}  Qd8 {[%clk 0:00:20]} 30. Rf2 {[%clk 0:00:20]}  Rxf2 {[%clk 0:00:06]} 31. Bxf2 {[%clk 0:00:20]}  Nac6 {[%clk 0:00:06]} 32. Rb7 {[%clk 0:00:19]}  Qa8 {[%clk 0:00:04]} 33. Kg2 {[%clk 0:00:19]}  Qa3 {[%clk 0:00:04]} 34. Qb3 {[%clk 0:00:18]}  Ra8 {[%clk 0:00:02]} 35. Qxa3 {[%clk 0:00:10]}  Rxa3 {[%clk 0:00:03]} 36. Rc7 {[%clk 0:00:11]}  Bf8 {[%clk 0:00:02]} 37. g4 {[%clk 0:00:11]}  Bxd6 {[%clk 0:00:02]} 38. cxd6 {[%clk 0:00:12]}  Rd3 {[%clk 0:00:01]} 39. Nxd3 {[%clk 0:00:11]} 1-0
+
+
+
+
+
+[Event "March 11 Late 2025"]
+[Date "2025.03.11"]
+[Round "8"]
+[White "Martinez Alcantara, Jose Eduardo"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "4"]
+[TimeControl "180+1"]
+[WhiteFideId "3805662"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3078"]
+[BlackElo "3151"]
+[WhiteTeam "MEX"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:43"]
+[BlackClock "0:00:01"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:03:00]}  e5 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:03:01]}  Nc6 {[%clk 0:03:01]} 3. Nc3 {[%clk 0:03:01]}  Nf6 {[%clk 0:03:01]} 4. h3 {[%clk 0:03:02]}  Bb4 {[%clk 0:02:58]} 5. Bd3 {[%clk 0:03:02]}  O-O {[%clk 0:02:46]} 6. O-O {[%clk 0:03:01]}  d6 {[%clk 0:02:46]} 7. a3 {[%clk 0:03:01]}  Bxc3 {[%clk 0:02:08]} 8. dxc3 {[%clk 0:03:02]}  h6 {[%clk 0:02:07]} 9. Re1 {[%clk 0:03:02]}  Be6 {[%clk 0:02:06]} 10. Nh2 {[%clk 0:02:57]}  a5 {[%clk 0:02:05]} 11. a4 {[%clk 0:02:56]}  Nd7 {[%clk 0:02:05]} 12. Ng4 {[%clk 0:02:49]}  Nc5 {[%clk 0:01:56]} 13. Bb5 {[%clk 0:02:48]}  Na7 {[%clk 0:01:52]} 14. Bf1 {[%clk 0:02:46]}  Nc6 {[%clk 0:01:41]} 15. f3 {[%clk 0:02:38]}  Ne7 {[%clk 0:01:37]} 16. Be3 {[%clk 0:02:35]}  b6 {[%clk 0:01:36]} 17. Nf2 {[%clk 0:02:20]}  Qe8 {[%clk 0:01:30]} 18. Bb5 {[%clk 0:02:19]}  Bd7 {[%clk 0:01:31]} 19. Bxc5 {[%clk 0:02:15]}  bxc5 {[%clk 0:01:31]} 20. Qe2 {[%clk 0:02:06]}  Rb8 {[%clk 0:01:29]} 21. Bxd7 {[%clk 0:02:01]}  Qxd7 {[%clk 0:01:30]} 22. b3 {[%clk 0:02:01]}  Qe6 {[%clk 0:01:18]} 23. Rad1 {[%clk 0:01:54]}  Ng6 {[%clk 0:01:17]} 24. Qd2 {[%clk 0:01:46]}  Nf4 {[%clk 0:00:30]} 25. Nd3 {[%clk 0:01:35]}  Nxd3 {[%clk 0:00:19]} 26. Qxd3 {[%clk 0:01:36]}  f5 {[%clk 0:00:15]} 27. Qa6 {[%clk 0:01:27]}  Ra8 {[%clk 0:00:08]} 28. Qc6 {[%clk 0:01:27]}  Rac8 {[%clk 0:00:07]} 29. Rd3 {[%clk 0:01:08]}  Qe8 {[%clk 0:00:07]} 30. Qb7 {[%clk 0:00:58]}  Kh8 {[%clk 0:00:03]} 31. Qa7 {[%clk 0:00:52]}  Ra8 {[%clk 0:00:02]} 32. Qxc7 {[%clk 0:00:51]}  c4 {[%clk 0:00:02]} 33. Qxc4 {[%clk 0:00:50]}  Rc8 {[%clk 0:00:02]} 34. Qb5 {[%clk 0:00:50]}  Qg6 {[%clk 0:00:02]} 35. Qd5 {[%clk 0:00:46]}  Rcd8 {[%clk 0:00:01]} 36. c4 {[%clk 0:00:46]}  f4 {[%clk 0:00:01]} 37. Red1 {[%clk 0:00:43]}  Rf6 {[%clk 0:00:01]} 38. Qxa5 {[%clk 0:00:43]}  Qg3 {[%clk 0:00:01]} 39. Qxd8+ {[%clk 0:00:43]} 1-0
+
+
+
+
+
+[Event "March 25 Late 2025"]
+[Date "2025.03.25"]
+[Round "6"]
+[White "Carlsen, Magnus"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "1"]
+[TimeControl "180+1"]
+[WhiteFideId "1503014"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3253"]
+[BlackElo "3196"]
+[WhiteTeam "NOR"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:17"]
+[BlackClock "0:00:00"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:03:00]}  c5 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:03:00]}  e6 {[%clk 0:03:00]} 3. c3 {[%clk 0:02:57]}  d5 {[%clk 0:03:00]} 4. exd5 {[%clk 0:02:56]}  exd5 {[%clk 0:03:01]} 5. d4 {[%clk 0:02:56]}  Nc6 {[%clk 0:03:02]} 6. Be3 {[%clk 0:02:51]}  cxd4 {[%clk 0:02:42]} 7. Nxd4 {[%clk 0:02:50]}  Nf6 {[%clk 0:02:43]} 8. Nd2 {[%clk 0:02:45]}  Bd6 {[%clk 0:02:36]} 9. Nb5 {[%clk 0:02:44]}  Bb8 {[%clk 0:02:28]} 10. Bc5 {[%clk 0:02:43]}  a6 {[%clk 0:02:15]} 11. Nd4 {[%clk 0:02:43]}  Nxd4 {[%clk 0:01:40]} 12. Bxd4 {[%clk 0:02:43]}  O-O {[%clk 0:01:40]} 13. Be2 {[%clk 0:02:44]}  Qd6 {[%clk 0:01:33]} 14. Nf1 {[%clk 0:02:38]}  Re8 {[%clk 0:01:28]} 15. Ne3 {[%clk 0:02:38]}  Ne4 {[%clk 0:01:27]} 16. g3 {[%clk 0:02:37]}  Bh3 {[%clk 0:01:25]} 17. Bg4 {[%clk 0:02:35]}  Qh6 {[%clk 0:01:23]} 18. Bxh3 {[%clk 0:02:26]}  Qxh3 {[%clk 0:01:24]} 19. Qf3 {[%clk 0:02:26]}  Bc7 {[%clk 0:00:38]} 20. O-O-O {[%clk 0:02:25]}  Rad8 {[%clk 0:00:39]} 21. Rhe1 {[%clk 0:02:20]}  Qh6 {[%clk 0:00:26]} 22. h4 {[%clk 0:02:04]}  Be5 {[%clk 0:00:15]} 23. Kb1 {[%clk 0:01:35]}  Bxd4 {[%clk 0:00:12]} 24. Rxd4 {[%clk 0:01:35]}  Qc6 {[%clk 0:00:07]} 25. Red1 {[%clk 0:01:31]}  Re5 {[%clk 0:00:04]} 26. c4 {[%clk 0:00:34]}  Rde8 {[%clk 0:00:04]} 27. cxd5 {[%clk 0:00:27]}  Qb6 {[%clk 0:00:03]} 28. Nc4 {[%clk 0:00:26]}  Qg6 {[%clk 0:00:04]} 29. Nxe5 {[%clk 0:00:24]}  Nd2+ {[%clk 0:00:04]} 30. Ka1 {[%clk 0:00:24]}  Nxf3 {[%clk 0:00:04]} 31. Nxg6 {[%clk 0:00:24]}  Nxd4 {[%clk 0:00:04]} 32. Nf4 {[%clk 0:00:24]}  Nb5 {[%clk 0:00:04]} 33. Kb1 {[%clk 0:00:23]}  Nd6 {[%clk 0:00:04]} 34. Kc2 {[%clk 0:00:22]}  Kf8 {[%clk 0:00:04]} 35. Kd3 {[%clk 0:00:21]}  Rc8 {[%clk 0:00:03]} 36. Re1 {[%clk 0:00:19]}  g6 {[%clk 0:00:03]} 37. Re2 {[%clk 0:00:19]}  Rc5 {[%clk 0:00:03]} 38. b3 {[%clk 0:00:18]}  a5 {[%clk 0:00:02]} 39. Rc2 {[%clk 0:00:16]}  Rxc2 {[%clk 0:00:01]} 40. Kxc2 {[%clk 0:00:17]}  Ne4 {[%clk 0:00:00]} 41. Nh3 {[%clk 0:00:17]} 1-0
+
+
+
+
+
+[Event "March 25 Late 2025"]
+[Date "2025.03.25"]
+[Round "10"]
+[White "Xiong, Jeffery"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "5"]
+[TimeControl "180+1"]
+[WhiteFideId "2047640"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3048"]
+[BlackElo "3186"]
+[WhiteTeam "USA"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:04"]
+[BlackClock "0:00:00"]
+[Variant "Standard"]
+
+1. d4 {[%clk 0:03:00]}  Nf6 {[%clk 0:03:00]} 2. c4 {[%clk 0:03:01]}  g6 {[%clk 0:02:59]} 3. Nc3 {[%clk 0:03:01]}  Bg7 {[%clk 0:02:59]} 4. e4 {[%clk 0:03:02]}  d6 {[%clk 0:03:00]} 5. Be2 {[%clk 0:03:02]}  O-O {[%clk 0:03:00]} 6. Be3 {[%clk 0:03:03]}  c5 {[%clk 0:03:00]} 7. dxc5 {[%clk 0:03:04]}  Qa5 {[%clk 0:02:57]} 8. Bd2 {[%clk 0:03:04]}  Qxc5 {[%clk 0:02:55]} 9. Nf3 {[%clk 0:03:05]}  Be6 {[%clk 0:02:54]} 10. Be3 {[%clk 0:03:00]}  Qa5 {[%clk 0:02:44]} 11. O-O {[%clk 0:02:56]}  Rc8 {[%clk 0:02:41]} 12. Nd2 {[%clk 0:02:54]}  Nc6 {[%clk 0:02:40]} 13. Rc1 {[%clk 0:02:54]}  a6 {[%clk 0:02:39]} 14. f4 {[%clk 0:02:34]}  b5 {[%clk 0:02:30]} 15. cxb5 {[%clk 0:02:23]}  axb5 {[%clk 0:02:31]} 16. f5 {[%clk 0:02:23]}  Bd7 {[%clk 0:02:29]} 17. Bxb5 {[%clk 0:02:20]}  Ne5 {[%clk 0:02:14]} 18. Bxd7 {[%clk 0:02:13]}  Nexd7 {[%clk 0:02:13]} 19. Nb3 {[%clk 0:01:46]}  Qa6 {[%clk 0:02:10]} 20. Bd4 {[%clk 0:01:28]}  Ne5 {[%clk 0:02:04]} 21. Bxe5 {[%clk 0:01:08]}  dxe5 {[%clk 0:02:02]} 22. Nd5 {[%clk 0:01:08]}  Nxd5 {[%clk 0:01:43]} 23. Qxd5 {[%clk 0:00:41]}  gxf5 {[%clk 0:01:30]} 24. exf5 {[%clk 0:00:34]}  Rd8 {[%clk 0:01:25]} 25. Qe4 {[%clk 0:00:33]}  Qxa2 {[%clk 0:01:23]} 26. Ra1 {[%clk 0:00:31]}  Qxb3 {[%clk 0:01:04]} 27. Rxa8 {[%clk 0:00:32]}  Rxa8 {[%clk 0:01:02]} 28. Qxa8+ {[%clk 0:00:33]}  Bf8 {[%clk 0:01:03]} 29. Qd8 {[%clk 0:00:11]}  Qxb2 {[%clk 0:00:46]} 30. f6 {[%clk 0:00:11]}  Qb4 {[%clk 0:00:40]} 31. fxe7 {[%clk 0:00:07]}  Qxe7 {[%clk 0:00:40]} 32. Qxe7 {[%clk 0:00:05]}  Bxe7 {[%clk 0:00:41]} 33. Rf5 {[%clk 0:00:05]}  f6 {[%clk 0:00:40]} 34. Kf2 {[%clk 0:00:05]}  Kf7 {[%clk 0:00:36]} 35. Kf3 {[%clk 0:00:06]}  Kg6 {[%clk 0:00:31]} 36. g4 {[%clk 0:00:06]}  Bb4 {[%clk 0:00:26]} 37. h4 {[%clk 0:00:06]}  Be1 {[%clk 0:00:26]} 38. h5+ {[%clk 0:00:06]}  Kg7 {[%clk 0:00:24]} 39. Ke4 {[%clk 0:00:06]}  Bh4 {[%clk 0:00:19]} 40. Rf3 {[%clk 0:00:06]}  Kf7 {[%clk 0:00:15]} 41. Kf5 {[%clk 0:00:06]}  h6 {[%clk 0:00:14]} 42. Rb3 {[%clk 0:00:05]}  Ke7 {[%clk 0:00:15]} 43. Rb6 {[%clk 0:00:05]}  Bg5 {[%clk 0:00:15]} 44. Ra6 {[%clk 0:00:05]}  Kd7 {[%clk 0:00:14]} 45. Ke4 {[%clk 0:00:04]}  Kc7 {[%clk 0:00:13]} 46. Kd5 {[%clk 0:00:04]}  Kb7 {[%clk 0:00:14]} 47. Re6 {[%clk 0:00:04]}  Kc7 {[%clk 0:00:14]} 48. Re7+ {[%clk 0:00:04]}  Kb6 {[%clk 0:00:00]} 49. Rg7 {[%clk 0:00:04]} 1-0
+
+
+
+
+
+[Event "March 25 Late 2025"]
+[Date "2025.03.25"]
+[Round "8"]
+[White "Tang, Andrew"]
+[Black "Sindarov, Javokhir"]
+[Result "1-0"]
+[Board "4"]
+[TimeControl "180+1"]
+[WhiteFideId "2059630"]
+[BlackFideId "14205483"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "3109"]
+[BlackElo "3192"]
+[WhiteTeam "USA"]
+[BlackTeam "UZB"]
+[WhiteClock "0:00:04"]
+[BlackClock "0:00:01"]
+[Variant "Standard"]
+
+1. d4 {[%clk 0:03:00]}  Nf6 {[%clk 0:03:00]} 2. Nf3 {[%clk 0:02:56]}  g6 {[%clk 0:02:56]} 3. Nbd2 {[%clk 0:02:54]}  d5 {[%clk 0:02:40]} 4. b4 {[%clk 0:02:53]}  Bg7 {[%clk 0:02:36]} 5. e3 {[%clk 0:02:53]}  a5 {[%clk 0:02:35]} 6. b5 {[%clk 0:02:53]}  c5 {[%clk 0:02:36]} 7. bxc6 {[%clk 0:02:53]}  Nxc6 {[%clk 0:02:37]} 8. Be2 {[%clk 0:02:50]}  O-O {[%clk 0:02:33]} 9. O-O {[%clk 0:02:48]}  Bf5 {[%clk 0:02:34]} 10. c3 {[%clk 0:02:47]}  Qc7 {[%clk 0:02:33]} 11. Ba3 {[%clk 0:02:41]}  Rfe8 {[%clk 0:02:33]} 12. Rc1 {[%clk 0:02:36]}  e5 {[%clk 0:02:30]} 13. dxe5 {[%clk 0:01:53]}  Nxe5 {[%clk 0:02:29]} 14. Nxe5 {[%clk 0:01:53]}  Qxe5 {[%clk 0:02:27]} 15. Nf3 {[%clk 0:01:52]}  Qb8 {[%clk 0:01:58]} 16. Nd4 {[%clk 0:01:19]}  Bd7 {[%clk 0:01:50]} 17. Qb3 {[%clk 0:01:19]}  a4 {[%clk 0:00:58]} 18. Qb2 {[%clk 0:01:03]}  Ne4 {[%clk 0:00:59]} 19. Rfd1 {[%clk 0:00:56]}  h5 {[%clk 0:00:31]} 20. Qb6 {[%clk 0:00:36]}  Bh6 {[%clk 0:00:23]} 21. Rc2 {[%clk 0:00:20]}  Nxf2 {[%clk 0:00:07]} 22. Bd6 {[%clk 0:00:20]}  Qc8 {[%clk 0:00:03]} 23. Kxf2 {[%clk 0:00:20]}  Bxe3+ {[%clk 0:00:04]} 24. Kf1 {[%clk 0:00:20]}  Bf5 {[%clk 0:00:05]} 25. Bd3 {[%clk 0:00:15]}  Bxd4 {[%clk 0:00:03]} 26. Qxd4 {[%clk 0:00:14]}  Ra6 {[%clk 0:00:03]} 27. Bg3 {[%clk 0:00:12]}  h4 {[%clk 0:00:03]} 28. Bxh4 {[%clk 0:00:11]}  Bxd3+ {[%clk 0:00:02]} 29. Qxd3 {[%clk 0:00:11]}  Re4 {[%clk 0:00:02]} 30. Bf2 {[%clk 0:00:12]}  Qf5 {[%clk 0:00:01]} 31. Qxd5 {[%clk 0:00:11]}  Re5 {[%clk 0:00:02]} 32. Qd8+ {[%clk 0:00:11]}  Kh7 {[%clk 0:00:02]} 33. Qd3 {[%clk 0:00:11]}  Qf6 {[%clk 0:00:02]} 34. Kg1 {[%clk 0:00:11]}  Rae6 {[%clk 0:00:02]} 35. Rf1 {[%clk 0:00:10]}  Qe7 {[%clk 0:00:02]} 36. Bd4 {[%clk 0:00:09]}  Rh5 {[%clk 0:00:02]} 37. Rcf2 {[%clk 0:00:09]}  f5 {[%clk 0:00:02]} 38. h3 {[%clk 0:00:10]}  Re4 {[%clk 0:00:02]} 39. Rf4 {[%clk 0:00:10]}  Re6 {[%clk 0:00:02]} 40. R4f3 {[%clk 0:00:10]}  Rh4 {[%clk 0:00:01]} 41. Re3 {[%clk 0:00:09]}  Rhe4 {[%clk 0:00:01]} 42. Rxe4 {[%clk 0:00:10]}  Rxe4 {[%clk 0:00:02]} 43. Qg3 {[%clk 0:00:10]}  b5 {[%clk 0:00:02]} 44. Rf4 {[%clk 0:00:10]}  b4 {[%clk 0:00:01]} 45. Rxe4 {[%clk 0:00:08]}  Qxe4 {[%clk 0:00:02]} 46. Qc7+ {[%clk 0:00:08]}  Kh6 {[%clk 0:00:02]} 47. Qd8 {[%clk 0:00:07]}  b3 {[%clk 0:00:01]} 48. Qh8+ {[%clk 0:00:06]}  Kg5 {[%clk 0:00:02]} 49. Bf6+ {[%clk 0:00:05]}  Kf4 {[%clk 0:00:01]} 50. Qh6+ {[%clk 0:00:04]} 1-0
+
+
+
+
+
+[Event "Rapid"]
+[Date "2026.06.18"]
+[Round "6"]
+[White "Sindarov, Javokhir"]
+[Black "Xue, Haowen"]
+[Result "1/2-1/2"]
+[Board "43"]
+[TimeControl "900+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "8625492"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2718"]
+[BlackElo "2442"]
+[WhiteTeam "Uzbekistan"]
+[BlackTeam "Shenzhen Qiyu Chess Club"]
+[WhiteClock "0:00:32"]
+[BlackClock "0:00:29"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:15:19]}  e6 {[%clk 0:15:16]} 2. g3 {[%clk 0:15:27]}  d5 {[%clk 0:15:19]} 3. Bg2 {[%clk 0:15:36]}  d4 {[%clk 0:14:54]} 4. Nf3 {[%clk 0:15:43]}  Nc6 {[%clk 0:15:01]} 5. O-O {[%clk 0:15:45]}  Bc5 {[%clk 0:15:05]} 6. d3 {[%clk 0:15:53]}  a5 {[%clk 0:14:45]} 7. Na3 {[%clk 0:15:19]}  e5 {[%clk 0:12:33]} 8. Nb5 {[%clk 0:14:56]}  Nf6 {[%clk 0:11:01]} 9. e3 {[%clk 0:14:32]}  dxe3 {[%clk 0:10:56]} 10. Bxe3 {[%clk 0:14:41]}  Bxe3 {[%clk 0:11:03]} 11. fxe3 {[%clk 0:14:49]}  O-O {[%clk 0:11:09]} 12. d4 {[%clk 0:14:01]}  Ng4 {[%clk 0:10:21]} 13. Qb3 {[%clk 0:11:41]}  e4 {[%clk 0:09:47]} 14. Nh4 {[%clk 0:07:40]}  f5 {[%clk 0:04:48]} 15. c5+ {[%clk 0:07:49]}  Kh8 {[%clk 0:04:53]} 16. d5 {[%clk 0:07:58]}  Nce5 {[%clk 0:04:39]} 17. d6 {[%clk 0:07:55]}  cxd6 {[%clk 0:03:47]} 18. Nxd6 {[%clk 0:08:02]}  g6 {[%clk 0:03:02]} 19. Qc3 {[%clk 0:05:30]}  Qe7 {[%clk 0:02:48]} 20. Rad1 {[%clk 0:05:18]}  Nf6 {[%clk 0:02:37]} 21. Nhxf5 {[%clk 0:03:30]}  gxf5 {[%clk 0:02:31]} 22. Nxf5 {[%clk 0:03:34]}  Bxf5 {[%clk 0:02:12]} 23. Rxf5 {[%clk 0:03:43]}  Rae8 {[%clk 0:01:47]} 24. Rd6 {[%clk 0:03:47]}  Nfd7 {[%clk 0:01:07]} 25. Rf4 {[%clk 0:02:44]}  Rf6 {[%clk 0:00:47]} 26. Qd4 {[%clk 0:02:35]}  Qg7 {[%clk 0:00:21]} 27. Bxe4 {[%clk 0:02:26]}  Rxd6 {[%clk 0:00:21]} 28. cxd6 {[%clk 0:02:34]}  Ng6 {[%clk 0:00:20]} 29. Bxg6 {[%clk 0:01:08]}  Qxd4 {[%clk 0:00:28]} 30. exd4 {[%clk 0:01:17]}  hxg6 {[%clk 0:00:37]} 31. Rf7 {[%clk 0:01:22]}  Rd8 {[%clk 0:00:31]} 32. Kf2 {[%clk 0:01:24]}  Kg8 {[%clk 0:00:37]} 33. Re7 {[%clk 0:01:32]}  b6 {[%clk 0:00:41]} 34. Kf3 {[%clk 0:01:20]}  Nf8 {[%clk 0:00:41]} 35. d7 {[%clk 0:00:46]}  Nxd7 {[%clk 0:00:47]} 36. Re6 {[%clk 0:00:54]}  Kf7 {[%clk 0:00:35]} 37. Rd6 {[%clk 0:01:03]}  g5 {[%clk 0:00:44]} 38. b3 {[%clk 0:00:29]}  Ke7 {[%clk 0:00:42]} 39. Rg6 {[%clk 0:00:31]}  Rf8+ {[%clk 0:00:33]} 40. Ke4 {[%clk 0:00:13]}  Rf2 {[%clk 0:00:40]} 41. h3 {[%clk 0:00:20]}  Rh2 {[%clk 0:00:25]} 42. Kd5 {[%clk 0:00:16]}  Rxh3 {[%clk 0:00:31]} 43. Kc6 {[%clk 0:00:15]}  Nf8 {[%clk 0:00:16]} 44. Rxg5 {[%clk 0:00:24]}  Rh6+ {[%clk 0:00:20]} 45. Kb7 {[%clk 0:00:29]}  Ne6 {[%clk 0:00:22]} 46. Re5 {[%clk 0:00:35]}  Kd6 {[%clk 0:00:17]} 47. Kxb6 {[%clk 0:00:25]}  Nxd4 {[%clk 0:00:23]} 48. Rxa5 {[%clk 0:00:32]}  Rg6 {[%clk 0:00:29]} 1/2-1/2
+
+
+
+
+
+[Event "Rapid"]
+[Date "2026.06.19"]
+[Round "10"]
+[White "Sindarov, Javokhir"]
+[Black "Anand, Viswanathan"]
+[Result "1/2-1/2"]
+[Board "37"]
+[TimeControl "900+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "5000017"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2718"]
+[BlackElo "2729"]
+[WhiteTeam "Uzbekistan"]
+[BlackTeam "Chess United"]
+[WhiteClock "0:06:09"]
+[BlackClock "0:09:40"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:14:49]}  e5 {[%clk 0:15:16]} 2. Nf3 {[%clk 0:14:58]}  Nc6 {[%clk 0:15:25]} 3. Bc4 {[%clk 0:15:05]}  Bc5 {[%clk 0:15:33]} 4. Nc3 {[%clk 0:15:14]}  Nf6 {[%clk 0:15:39]} 5. d3 {[%clk 0:15:23]}  d6 {[%clk 0:15:40]} 6. Na4 {[%clk 0:15:15]}  Bb6 {[%clk 0:15:44]} 7. a3 {[%clk 0:15:24]}  h6 {[%clk 0:15:42]} 8. h3 {[%clk 0:15:29]}  Qe7 {[%clk 0:15:32]} 9. c3 {[%clk 0:15:16]}  Be6 {[%clk 0:15:39]} 10. Bxe6 {[%clk 0:15:24]}  Qxe6 {[%clk 0:15:47]} 11. b4 {[%clk 0:15:30]}  O-O {[%clk 0:15:45]} 12. O-O {[%clk 0:15:38]}  Nd7 {[%clk 0:15:44]} 13. Nh4 {[%clk 0:13:07]}  Ne7 {[%clk 0:15:19]} 14. Qg4 {[%clk 0:13:15]}  Nf6 {[%clk 0:14:12]} 15. Qf3 {[%clk 0:12:23]}  c6 {[%clk 0:13:34]} 16. Nxb6 {[%clk 0:11:32]}  axb6 {[%clk 0:13:42]} 17. g4 {[%clk 0:11:40]}  d5 {[%clk 0:13:35]} 18. g5 {[%clk 0:09:13]}  dxe4 {[%clk 0:13:24]} 19. dxe4 {[%clk 0:09:22]}  hxg5 {[%clk 0:13:10]} 20. Bxg5 {[%clk 0:09:31]}  Nh7 {[%clk 0:13:05]} 21. Bxe7 {[%clk 0:09:07]}  Qxe7 {[%clk 0:13:11]} 22. Nf5 {[%clk 0:09:16]}  Qf6 {[%clk 0:13:09]} 23. Qg3 {[%clk 0:07:56]}  Ng5 {[%clk 0:12:32]} 24. Rfe1 {[%clk 0:06:39]}  Rfd8 {[%clk 0:11:43]} 25. Kh1 {[%clk 0:06:03]}  Nxe4 {[%clk 0:09:40]} 26. Rxe4 {[%clk 0:06:09]} 1/2-1/2
+
+
+
+
+
+[Event "Rapid"]
+[Date "2026.06.19"]
+[Round "11"]
+[White "Sindarov, Javokhir"]
+[Black "Praggnanandhaa R"]
+[Result "1/2-1/2"]
+[Board "49"]
+[TimeControl "900+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "25059530"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2718"]
+[BlackElo "2663"]
+[WhiteTeam "Uzbekistan"]
+[BlackTeam "Chessgurukul"]
+[WhiteClock "0:04:34"]
+[BlackClock "0:00:56"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:15:06]}  e6 {[%clk 0:14:58]} 2. g3 {[%clk 0:15:14]}  d5 {[%clk 0:14:55]} 3. Bg2 {[%clk 0:15:23]}  d4 {[%clk 0:14:59]} 4. Nf3 {[%clk 0:15:31]}  Nc6 {[%clk 0:15:07]} 5. O-O {[%clk 0:15:34]}  Nh6 {[%clk 0:15:09]} 6. e3 {[%clk 0:15:39]}  g6 {[%clk 0:15:17]} 7. Nxd4 {[%clk 0:15:30]}  Nxd4 {[%clk 0:15:23]} 8. exd4 {[%clk 0:15:38]}  Qxd4 {[%clk 0:15:30]} 9. Qa4+ {[%clk 0:15:47]}  Bd7 {[%clk 0:15:39]} 10. Qb3 {[%clk 0:15:56]}  Bg7 {[%clk 0:15:28]} 11. Nc3 {[%clk 0:15:43]}  O-O {[%clk 0:15:20]} 12. Ne2 {[%clk 0:15:38]}  Qe5 {[%clk 0:14:26]} 13. Bf3 {[%clk 0:11:44]}  Nf5 {[%clk 0:13:57]} 14. d4 {[%clk 0:11:36]}  Qa5 {[%clk 0:11:36]} 15. Qxb7 {[%clk 0:09:27]}  Rab8 {[%clk 0:11:45]} 16. Qe4 {[%clk 0:09:30]}  c5 {[%clk 0:11:53]} 17. dxc5 {[%clk 0:08:16]}  Qxc5 {[%clk 0:12:02]} 18. Rb1 {[%clk 0:08:21]}  Rfc8 {[%clk 0:09:51]} 19. Qd3 {[%clk 0:08:08]}  Bc6 {[%clk 0:07:58]} 20. Bxc6 {[%clk 0:07:20]}  Qxc6 {[%clk 0:08:06]} 21. b3 {[%clk 0:07:12]}  Rd8 {[%clk 0:08:06]} 22. Qc2 {[%clk 0:07:18]}  h5 {[%clk 0:08:03]} 23. Bg5 {[%clk 0:06:35]}  f6 {[%clk 0:07:54]} 24. Bf4 {[%clk 0:05:49]}  e5 {[%clk 0:07:39]} 25. Be3 {[%clk 0:05:15]}  Qf3 {[%clk 0:06:06]} 26. Nc3 {[%clk 0:05:24]}  Nxe3 {[%clk 0:05:46]} 27. fxe3 {[%clk 0:05:33]}  Qxe3+ {[%clk 0:05:55]} 28. Rf2 {[%clk 0:05:43]}  Rbc8 {[%clk 0:04:27]} 29. Rd1 {[%clk 0:05:50]}  Rxd1+ {[%clk 0:03:10]} 30. Nxd1 {[%clk 0:05:59]}  Qd4 {[%clk 0:02:34]} 31. Nc3 {[%clk 0:06:08]}  f5 {[%clk 0:02:41]} 32. Nd5 {[%clk 0:06:11]}  Re8 {[%clk 0:02:49]} 33. Kg2 {[%clk 0:05:48]}  e4 {[%clk 0:02:58]} 34. Rd2 {[%clk 0:05:39]}  Qe5 {[%clk 0:03:07]} 35. Nf4 {[%clk 0:05:30]}  g5 {[%clk 0:02:49]} 36. Rd5 {[%clk 0:04:09]}  gxf4 {[%clk 0:02:16]} 37. Rxe5 {[%clk 0:04:18]}  f3+ {[%clk 0:02:25]} 38. Kh3 {[%clk 0:04:27]}  Rxe5 {[%clk 0:01:40]} 39. c5 {[%clk 0:04:34]}  e3 {[%clk 0:01:44]} 40. c6 {[%clk 0:04:43]}  f2 {[%clk 0:00:41]} 41. Qc4+ {[%clk 0:04:53]}  Kh7 {[%clk 0:00:48]} 42. Qe2 {[%clk 0:04:48]}  Rc5 {[%clk 0:00:22]} 43. Kg2 {[%clk 0:04:10]}  Rc1 {[%clk 0:00:29]} 44. Qxh5+ {[%clk 0:04:06]}  Kg8 {[%clk 0:00:38]} 45. Qe8+ {[%clk 0:04:16]}  Kh7 {[%clk 0:00:47]} 46. Qh5+ {[%clk 0:04:25]}  Kg8 {[%clk 0:00:56]} 47. Qe8+ {[%clk 0:04:34]} 1/2-1/2
+
+
+
+
+
+[Event "Blitz C"]
+[Date "2026.06.20"]
+[Round "1"]
+[White "Sindarov, Javokhir"]
+[Black "Zhao, Chenxi"]
+[Result "1/2-1/2"]
+[Board "8"]
+[TimeControl "180+2"]
+[WhiteFideId "14205483"]
+[BlackFideId "8611513"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2672"]
+[BlackElo "2377"]
+[WhiteTeam "Uzbekistan"]
+[BlackTeam "Kidult Chess Academy Hong Kong"]
+[WhiteClock "0:00:08"]
+[BlackClock "0:00:15"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:03:03]}  a6 {[%clk 0:03:03]} 2. d4 {[%clk 0:03:04]}  e6 {[%clk 0:03:04]} 3. Bd3 {[%clk 0:02:56]}  d5 {[%clk 0:03:05]} 4. exd5 {[%clk 0:02:52]}  exd5 {[%clk 0:03:05]} 5. Ne2 {[%clk 0:02:54]}  Bd6 {[%clk 0:03:04]} 6. O-O {[%clk 0:02:53]}  Ne7 {[%clk 0:03:04]} 7. Bf4 {[%clk 0:02:53]}  O-O {[%clk 0:03:02]} 8. Nd2 {[%clk 0:02:53]}  Nbc6 {[%clk 0:03:00]} 9. c3 {[%clk 0:02:54]}  Bg4 {[%clk 0:02:52]} 10. f3 {[%clk 0:02:51]}  Bf5 {[%clk 0:02:50]} 11. Qc2 {[%clk 0:02:51]}  Bxd3 {[%clk 0:02:48]} 12. Qxd3 {[%clk 0:02:50]}  Ng6 {[%clk 0:02:48]} 13. Bxd6 {[%clk 0:02:44]}  Qxd6 {[%clk 0:02:48]} 14. f4 {[%clk 0:02:39]}  Rfe8 {[%clk 0:02:20]} 15. f5 {[%clk 0:02:37]}  Nf8 {[%clk 0:02:20]} 16. Rae1 {[%clk 0:01:44]}  Nd7 {[%clk 0:02:18]} 17. Qg3 {[%clk 0:01:40]}  Qxg3 {[%clk 0:02:10]} 18. Nxg3 {[%clk 0:01:41]}  Kf8 {[%clk 0:02:06]} 19. Nh5 {[%clk 0:01:39]}  Nb6 {[%clk 0:01:29]} 20. b3 {[%clk 0:01:30]}  Rxe1 {[%clk 0:01:14]} 21. Rxe1 {[%clk 0:01:31]}  g6 {[%clk 0:01:13]} 22. Nf6 {[%clk 0:01:25]}  Kg7 {[%clk 0:01:07]} 23. Ne8+ {[%clk 0:01:14]}  Kf8 {[%clk 0:01:07]} 24. Nf6 {[%clk 0:01:14]}  Kg7 {[%clk 0:01:08]} 25. Ng4 {[%clk 0:01:05]}  gxf5 {[%clk 0:01:00]} 26. Nf2 {[%clk 0:00:53]}  Na7 {[%clk 0:00:42]} 27. a4 {[%clk 0:00:46]}  Kf6 {[%clk 0:00:37]} 28. Nd3 {[%clk 0:00:45]}  Nd7 {[%clk 0:00:34]} 29. b4 {[%clk 0:00:16]}  Rd8 {[%clk 0:00:26]} 30. Nb3 {[%clk 0:00:13]}  b6 {[%clk 0:00:24]} 31. Nf4 {[%clk 0:00:11]}  Nf8 {[%clk 0:00:19]} 32. Nc1 {[%clk 0:00:12]}  Ne6 {[%clk 0:00:20]} 33. Ncd3 {[%clk 0:00:12]}  a5 {[%clk 0:00:17]} 34. b5 {[%clk 0:00:10]}  Nc8 {[%clk 0:00:18]} 35. Re5 {[%clk 0:00:08]}  Ne7 {[%clk 0:00:19]} 36. g3 {[%clk 0:00:09]}  Ng7 {[%clk 0:00:15]} 37. Kf1 {[%clk 0:00:07]}  Ne6 {[%clk 0:00:16]} 38. Ke1 {[%clk 0:00:08]}  Rd6 {[%clk 0:00:17]} 39. Kd1 {[%clk 0:00:08]}  Ng6 {[%clk 0:00:12]} 40. Rxd5 {[%clk 0:00:05]}  Ngxf4 {[%clk 0:00:12]} 41. Nxf4 {[%clk 0:00:06]}  Nxf4 {[%clk 0:00:13]} 42. Rxd6+ {[%clk 0:00:08]}  cxd6 {[%clk 0:00:14]} 43. gxf4 {[%clk 0:00:09]}  d5 {[%clk 0:00:09]} 44. Ke2 {[%clk 0:00:10]}  Ke6 {[%clk 0:00:09]} 45. Kf3 {[%clk 0:00:11]}  Kf6 {[%clk 0:00:10]} 46. Ke3 {[%clk 0:00:12]}  Ke6 {[%clk 0:00:11]} 47. Kd3 {[%clk 0:00:13]}  h6 {[%clk 0:00:11]} 48. Ke3 {[%clk 0:00:13]}  Kf6 {[%clk 0:00:13]} 49. Ke2 {[%clk 0:00:15]}  Ke6 {[%clk 0:00:14]} 50. Kf1 {[%clk 0:00:09]}  Kf6 {[%clk 0:00:15]} 51. Kf2 {[%clk 0:00:11]}  Ke6 {[%clk 0:00:16]} 52. Ke2 {[%clk 0:00:12]}  Kf6 {[%clk 0:00:17]} 53. Kd3 {[%clk 0:00:13]}  Ke6 {[%clk 0:00:18]} 54. c4 {[%clk 0:00:13]}  dxc4+ {[%clk 0:00:14]} 55. Kxc4 {[%clk 0:00:11]}  Kd6 {[%clk 0:00:14]} 56. d5 {[%clk 0:00:15]}  Kd7 {[%clk 0:00:12]} 57. Kd3 {[%clk 0:00:15]}  Kc7 {[%clk 0:00:11]} 58. Kc3 {[%clk 0:00:14]}  Kd7 {[%clk 0:00:11]} 59. Kd4 {[%clk 0:00:07]}  Kd6 {[%clk 0:00:12]} 60. h3 {[%clk 0:00:09]}  f6 {[%clk 0:00:12]} 61. Kc4 {[%clk 0:00:08]}  Kd7 {[%clk 0:00:13]} 62. Kd3 {[%clk 0:00:08]}  Kd6 {[%clk 0:00:14]} 63. Kd4 {[%clk 0:00:09]}  Kd7 {[%clk 0:00:15]} 64. Kc4 {[%clk 0:00:08]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Saint Louis Rapid & Blitz 2026"]
+[Date "2026.08.02"]
+[Round "1"]
+[White "Sindarov, Javokhir"]
+[Black "Giri, Anish"]
+[Result "1/2-1/2"]
+[Board "3"]
+[TimeControl "1500+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "24116068"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2730"]
+[BlackElo "2659"]
+[WhiteTeam "UZB"]
+[BlackTeam "NED"]
+[WhiteClock "0:00:44"]
+[BlackClock "0:00:44"]
+[Variant "Standard"]
+
+1. d4 {[%clk 0:25:17]}  Nf6 {[%clk 0:25:19]} 2. c4 {[%clk 0:25:25]}  e6 {[%clk 0:25:27]} 3. Nf3 {[%clk 0:25:34]}  d5 {[%clk 0:25:36]} 4. Nc3 {[%clk 0:25:42]}  Bb4 {[%clk 0:25:37]} 5. Qb3 {[%clk 0:25:47]}  c5 {[%clk 0:25:38]} 6. dxc5 {[%clk 0:25:54]}  Nc6 {[%clk 0:25:41]} 7. Bg5 {[%clk 0:25:58]}  Qa5 {[%clk 0:25:13]} 8. Bxf6 {[%clk 0:26:05]}  dxc4 {[%clk 0:25:16]} 9. Qxc4 {[%clk 0:26:14]}  gxf6 {[%clk 0:25:24]} 10. Rc1 {[%clk 0:26:21]}  Qxc5 {[%clk 0:24:35]} 11. Qf4 {[%clk 0:26:29]}  Ke7 {[%clk 0:23:34]} 12. g3 {[%clk 0:26:37]}  e5 {[%clk 0:23:12]} 13. Qh6 {[%clk 0:26:45]}  Nd4 {[%clk 0:14:34]} 14. a3 {[%clk 0:26:53]}  Bxc3+ {[%clk 0:13:20]} 15. Rxc3 {[%clk 0:27:02]}  Qb6 {[%clk 0:13:25]} 16. Nxd4 {[%clk 0:22:54]}  exd4 {[%clk 0:13:33]} 17. Rf3 {[%clk 0:23:02]}  Bd7 {[%clk 0:09:51]} 18. Bh3 {[%clk 0:21:17]}  Bxh3 {[%clk 0:08:26]} 19. Qxh3 {[%clk 0:21:25]}  Qxb2 {[%clk 0:08:27]} 20. O-O {[%clk 0:21:29]}  Qxe2 {[%clk 0:07:56]} 21. Rf4 {[%clk 0:20:52]}  Qe5 {[%clk 0:06:53]} 22. Rb1 {[%clk 0:13:34]}  b6 {[%clk 0:05:13]} 23. Kf1 {[%clk 0:12:25]}  Qg5 {[%clk 0:03:35]} 24. Re1+ {[%clk 0:12:21]}  Kf8 {[%clk 0:03:36]} 25. Qd7 {[%clk 0:12:19]}  h5 {[%clk 0:03:19]} 26. h4 {[%clk 0:03:07]}  Qg6 {[%clk 0:03:27]} 27. Qxd4 {[%clk 0:03:08]}  Kg7 {[%clk 0:03:34]} 28. Re3 {[%clk 0:03:16]}  Rhd8 {[%clk 0:03:00]} 29. Qa1 {[%clk 0:03:14]}  Rd6 {[%clk 0:02:45]} 30. Ref3 {[%clk 0:03:02]}  Rc8 {[%clk 0:02:42]} 31. Kg2 {[%clk 0:02:47]}  Rc5 {[%clk 0:02:40]} 32. a4 {[%clk 0:02:56]}  Rcd5 {[%clk 0:02:39]} 33. Qb2 {[%clk 0:02:33]}  Rd3 {[%clk 0:02:18]} 34. Qe2 {[%clk 0:02:16]}  Rxf3 {[%clk 0:01:56]} 35. Qxf3 {[%clk 0:02:25]}  Re6 {[%clk 0:02:01]} 36. Kh2 {[%clk 0:01:38]}  Re5 {[%clk 0:02:08]} 37. g4 {[%clk 0:01:38]}  Rc5 {[%clk 0:00:34]} 38. Qg3 {[%clk 0:00:32]}  Rd5 {[%clk 0:00:24]} 39. Qg2 {[%clk 0:00:38]}  Rc5 {[%clk 0:00:26]} 40. Qg3 {[%clk 0:00:32]}  Rd5 {[%clk 0:00:35]} 41. Qg2 {[%clk 0:00:41]}  Rc5 {[%clk 0:00:44]} 42. Qg3 {[%clk 0:00:44]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Saint Louis Rapid & Blitz 2026"]
+[Date "2026.08.03"]
+[Round "5"]
+[White "Sindarov, Javokhir"]
+[Black "Aronian, Levon"]
+[Result "1/2-1/2"]
+[Board "4"]
+[TimeControl "1500+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "13300474"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2730"]
+[BlackElo "2750"]
+[WhiteTeam "UZB"]
+[BlackTeam "USA"]
+[WhiteClock "0:00:32"]
+[BlackClock "0:00:35"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:25:17]}  e6 {[%clk 0:25:19]} 2. d4 {[%clk 0:25:26]}  d5 {[%clk 0:25:28]} 3. e5 {[%clk 0:25:33]}  c5 {[%clk 0:25:37]} 4. c3 {[%clk 0:25:42]}  Nc6 {[%clk 0:25:46]} 5. Nf3 {[%clk 0:25:49]}  Bd7 {[%clk 0:25:54]} 6. Be2 {[%clk 0:25:54]}  Nge7 {[%clk 0:25:44]} 7. O-O {[%clk 0:25:50]}  Rc8 {[%clk 0:25:36]} 8. Na3 {[%clk 0:24:04]}  Ng6 {[%clk 0:25:33]} 9. Nc2 {[%clk 0:23:37]}  f6 {[%clk 0:25:38]} 10. exf6 {[%clk 0:23:23]}  Qxf6 {[%clk 0:25:46]} 11. c4 {[%clk 0:19:03]}  dxc4 {[%clk 0:25:44]} 12. Bg5 {[%clk 0:18:19]}  Qf7 {[%clk 0:25:52]} 13. Bxc4 {[%clk 0:18:25]}  cxd4 {[%clk 0:25:36]} 14. Ncxd4 {[%clk 0:18:25]}  Nxd4 {[%clk 0:21:33]} 15. Qxd4 {[%clk 0:18:23]}  h6 {[%clk 0:21:41]} 16. Be3 {[%clk 0:16:24]}  Bc5 {[%clk 0:17:15]} 17. Qe4 {[%clk 0:16:06]}  Bxe3 {[%clk 0:15:34]} 18. fxe3 {[%clk 0:16:12]}  Qf5 {[%clk 0:15:36]} 19. Qd4 {[%clk 0:13:47]}  e5 {[%clk 0:15:45]} 20. Qd5 {[%clk 0:10:55]}  Bc6 {[%clk 0:07:55]} 21. Qd2 {[%clk 0:09:54]}  Rf8 {[%clk 0:04:08]} 22. Nd4 {[%clk 0:05:58]}  Qg5 {[%clk 0:04:16]} 23. Nxc6 {[%clk 0:03:27]}  bxc6 {[%clk 0:04:25]} 24. Rxf8+ {[%clk 0:01:49]}  Nxf8 {[%clk 0:04:34]} 25. Rf1 {[%clk 0:01:44]}  Nd7 {[%clk 0:04:06]} 26. Be6 {[%clk 0:00:17]}  Rd8 {[%clk 0:03:14]} 27. Qd6 {[%clk 0:00:25]}  Qxe3+ {[%clk 0:02:41]} 28. Kh1 {[%clk 0:00:34]}  Nf6 {[%clk 0:02:50]} 29. Qxc6+ {[%clk 0:00:39]}  Ke7 {[%clk 0:02:59]} 30. Qc7+ {[%clk 0:00:48]}  Kxe6 {[%clk 0:03:08]} 31. Qxd8 {[%clk 0:00:57]}  e4 {[%clk 0:02:27]} 32. Qc8+ {[%clk 0:00:40]}  Kf7 {[%clk 0:02:12]} 33. Qc3 {[%clk 0:00:25]}  Qe2 {[%clk 0:01:59]} 34. Kg1 {[%clk 0:00:32]}  Qa6 {[%clk 0:01:40]} 35. Qb3+ {[%clk 0:00:28]}  Kg6 {[%clk 0:01:48]} 36. h3 {[%clk 0:00:32]}  Qa5 {[%clk 0:01:35]} 37. Qg3+ {[%clk 0:00:18]}  Kh7 {[%clk 0:01:44]} 38. Qf2 {[%clk 0:00:23]}  Qxa2 {[%clk 0:01:08]} 39. Qf5+ {[%clk 0:00:31]}  Kg8 {[%clk 0:00:48]} 40. Qc8+ {[%clk 0:00:26]}  Kh7 {[%clk 0:00:56]} 41. Qf5+ {[%clk 0:00:35]}  Kg8 {[%clk 0:01:05]} 42. Qe5 {[%clk 0:00:16]}  Qb3 {[%clk 0:00:51]} 43. Kh2 {[%clk 0:00:16]}  Qe3 {[%clk 0:00:37]} 44. Qe6+ {[%clk 0:00:15]}  Kh7 {[%clk 0:00:28]} 45. Qf5+ {[%clk 0:00:23]}  Kg8 {[%clk 0:00:34]} 46. Rd1 {[%clk 0:00:23]}  Qb6 {[%clk 0:00:42]} 47. Qe5 {[%clk 0:00:31]}  Kh7 {[%clk 0:00:46]} 48. Qf5+ {[%clk 0:00:15]}  Kg8 {[%clk 0:00:55]} 49. Qe5 {[%clk 0:00:24]}  Kh7 {[%clk 0:01:04]} 50. Rc1 {[%clk 0:00:25]}  Qf2 {[%clk 0:01:02]} 51. b4 {[%clk 0:00:18]}  h5 {[%clk 0:00:53]} 52. Qc5 {[%clk 0:00:20]}  Qd2 {[%clk 0:00:31]} 53. Qf5+ {[%clk 0:00:19]}  Kh6 {[%clk 0:00:36]} 54. Qc5 {[%clk 0:00:14]}  h4 {[%clk 0:00:28]} 55. Rf1 {[%clk 0:00:15]}  e3 {[%clk 0:00:20]} 56. Qc1 {[%clk 0:00:23]}  Nd5 {[%clk 0:00:02]} 57. Qc6+ {[%clk 0:00:12]}  Nf6 {[%clk 0:00:16]} 58. Qc1 {[%clk 0:00:16]}  Nd5 {[%clk 0:00:25]} 59. Kg1 {[%clk 0:00:15]}  Nc3 {[%clk 0:00:29]} 60. Qe1 {[%clk 0:00:13]}  Ne2+ {[%clk 0:00:29]} 61. Kh2 {[%clk 0:00:21]}  Ng3 {[%clk 0:00:37]} 62. Rg1 {[%clk 0:00:25]}  Nf5 {[%clk 0:00:27]} 63. Rf1 {[%clk 0:00:21]}  Ng3 {[%clk 0:00:35]} 64. Rg1 {[%clk 0:00:25]}  Nf5 {[%clk 0:00:32]} 65. Rf1 {[%clk 0:00:35]}  Ng3 {[%clk 0:00:35]} 66. Rg1 {[%clk 0:00:32]}  Qd6 {[%clk 0:00:35]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Saint Louis Rapid & Blitz 2026"]
+[Date "2026.08.04"]
+[Round "7"]
+[White "Sindarov, Javokhir"]
+[Black "Dominguez Perez, Leinier"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "1500+10"]
+[WhiteFideId "14205483"]
+[BlackFideId "3503240"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2730"]
+[BlackElo "2655"]
+[WhiteTeam "UZB"]
+[BlackTeam "USA"]
+[WhiteClock "0:00:56"]
+[BlackClock "0:01:00"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:25:17]}  e5 {[%clk 0:25:16]} 2. Nf3 {[%clk 0:25:24]}  Nc6 {[%clk 0:25:21]} 3. Bc4 {[%clk 0:25:27]}  Bc5 {[%clk 0:25:28]} 4. b4 {[%clk 0:25:34]}  Bxb4 {[%clk 0:25:25]} 5. c3 {[%clk 0:25:43]}  Ba5 {[%clk 0:25:11]} 6. d4 {[%clk 0:25:48]}  d6 {[%clk 0:25:08]} 7. Qb3 {[%clk 0:25:55]}  Qd7 {[%clk 0:25:14]} 8. O-O {[%clk 0:24:55]}  Bb6 {[%clk 0:25:20]} 9. Nbd2 {[%clk 0:25:01]}  Na5 {[%clk 0:25:09]} 10. Qc2 {[%clk 0:25:09]}  Nxc4 {[%clk 0:25:08]} 11. Nxc4 {[%clk 0:25:17]}  Qc6 {[%clk 0:25:02]} 12. Nxb6 {[%clk 0:25:24]}  axb6 {[%clk 0:24:37]} 13. dxe5 {[%clk 0:25:32]}  dxe5 {[%clk 0:21:52]} 14. Nxe5 {[%clk 0:25:40]}  Qc5 {[%clk 0:17:09]} 15. Nd3 {[%clk 0:24:48]}  Qc4 {[%clk 0:16:53]} 16. Bg5 {[%clk 0:15:33]}  f6 {[%clk 0:16:54]} 17. Bf4 {[%clk 0:15:42]}  Ne7 {[%clk 0:16:53]} 18. Rfb1 {[%clk 0:13:51]}  Be6 {[%clk 0:15:07]} 19. Rb4 {[%clk 0:13:45]}  Qc6 {[%clk 0:15:15]} 20. Rd4 {[%clk 0:12:32]}  O-O {[%clk 0:14:47]} 21. a4 {[%clk 0:12:11]}  Rfd8 {[%clk 0:13:14]} 22. Nb4 {[%clk 0:12:19]}  Qc5 {[%clk 0:13:23]} 23. Qd2 {[%clk 0:12:22]}  Re8 {[%clk 0:12:26]} 24. Nd3 {[%clk 0:11:49]}  Qc6 {[%clk 0:10:30]} 25. h3 {[%clk 0:11:48]}  Rec8 {[%clk 0:04:41]} 26. Nb4 {[%clk 0:09:52]}  Qe8 {[%clk 0:03:54]} 27. Nd5 {[%clk 0:09:52]}  Nxd5 {[%clk 0:03:37]} 28. exd5 {[%clk 0:10:00]}  Bd7 {[%clk 0:03:45]} 29. Re1 {[%clk 0:09:44]}  Qf7 {[%clk 0:03:38]} 30. Bxc7 {[%clk 0:07:10]}  Rxa4 {[%clk 0:01:30]} 31. Rxa4 {[%clk 0:06:46]}  Bxa4 {[%clk 0:01:40]} 32. Bxb6 {[%clk 0:06:19]}  Re8 {[%clk 0:01:37]} 33. Be3 {[%clk 0:05:26]}  Bb3 {[%clk 0:00:49]} 34. d6 {[%clk 0:05:06]}  Ba4 {[%clk 0:00:56]} 35. Rb1 {[%clk 0:04:26]}  Bc6 {[%clk 0:00:57]} 36. Rb4 {[%clk 0:04:34]}  Qd7 {[%clk 0:00:38]} 37. Qd3 {[%clk 0:04:22]}  Re5 {[%clk 0:00:28]} 38. Rd4 {[%clk 0:04:21]}  Re8 {[%clk 0:00:15]} 39. c4 {[%clk 0:03:55]}  Qf7 {[%clk 0:00:15]} 40. Rg4 {[%clk 0:03:38]}  Bd7 {[%clk 0:00:21]} 41. Rg3 {[%clk 0:03:38]}  Kh8 {[%clk 0:00:25]} 42. Kh2 {[%clk 0:03:11]}  h6 {[%clk 0:00:29]} 43. Qd4 {[%clk 0:02:58]}  Bc6 {[%clk 0:00:15]} 44. Qd3 {[%clk 0:01:22]}  Be4 {[%clk 0:00:16]} 45. Qd2 {[%clk 0:01:26]}  Kh7 {[%clk 0:00:21]} 46. Bd4 {[%clk 0:01:27]}  Rd8 {[%clk 0:00:16]} 47. Qf4 {[%clk 0:01:27]}  Bc6 {[%clk 0:00:13]} 48. Qf5+ {[%clk 0:01:17]}  Kh8 {[%clk 0:00:20]} 49. Qf4 {[%clk 0:00:56]}  Re8 {[%clk 0:00:19]} 50. Qd2 {[%clk 0:00:59]}  Kh7 {[%clk 0:00:21]} 51. c5 {[%clk 0:00:58]}  Kh8 {[%clk 0:00:17]} 52. f3 {[%clk 0:01:04]}  Kh7 {[%clk 0:00:20]} 53. Qd3+ {[%clk 0:01:07]}  Kh8 {[%clk 0:00:29]} 54. Rg6 {[%clk 0:00:56]}  Re6 {[%clk 0:00:31]} 55. Bc3 {[%clk 0:00:48]}  Bd7 {[%clk 0:00:35]} 56. h4 {[%clk 0:00:49]}  Qe8 {[%clk 0:00:20]} 57. Bd4 {[%clk 0:00:35]}  Qf7 {[%clk 0:00:17]} 58. h5 {[%clk 0:00:43]}  Bc6 {[%clk 0:00:17]} 59. Bc3 {[%clk 0:00:47]}  Be8 {[%clk 0:00:19]} 60. Qf5 {[%clk 0:00:44]}  Bd7 {[%clk 0:00:20]} 61. Qc2 {[%clk 0:00:30]}  Be8 {[%clk 0:00:21]} 62. Qf5 {[%clk 0:00:26]}  Bd7 {[%clk 0:00:29]} 63. Qf4 {[%clk 0:00:35]}  Kh7 {[%clk 0:00:27]} 64. Kg1 {[%clk 0:00:30]}  Kh8 {[%clk 0:00:19]} 65. Qd4 {[%clk 0:00:33]}  Kh7 {[%clk 0:00:18]} 66. Qd3 {[%clk 0:00:24]}  Kh8 {[%clk 0:00:25]} 67. Qd4 {[%clk 0:00:19]}  Re5 {[%clk 0:00:20]} 68. Qh4 {[%clk 0:00:18]}  Rf5 {[%clk 0:00:16]} 69. Bd4 {[%clk 0:00:19]}  Kh7 {[%clk 0:00:17]} 70. Qg4 {[%clk 0:00:13]}  Kh8 {[%clk 0:00:16]} 71. Qh4 {[%clk 0:00:17]}  Kh7 {[%clk 0:00:23]} 72. Be3 {[%clk 0:00:15]}  Rxh5 {[%clk 0:00:24]} 73. Qxh5 {[%clk 0:00:16]}  Qxg6 {[%clk 0:00:33]} 74. Qh4 {[%clk 0:00:14]}  Bc6 {[%clk 0:00:35]} 75. Qf4 {[%clk 0:00:19]}  Qd3 {[%clk 0:00:26]} 76. Bd4 {[%clk 0:00:20]}  Qg6 {[%clk 0:00:26]} 77. Bf2 {[%clk 0:00:18]}  Qg5 {[%clk 0:00:19]} 78. Qd4 {[%clk 0:00:26]}  Qf5 {[%clk 0:00:27]} 79. Be3 {[%clk 0:00:29]}  Qb1+ {[%clk 0:00:28]} 80. Kf2 {[%clk 0:00:38]}  Qc2+ {[%clk 0:00:37]} 81. Bd2 {[%clk 0:00:47]}  Qf5 {[%clk 0:00:44]} 82. Be3 {[%clk 0:00:38]}  Qc2+ {[%clk 0:00:52]} 83. Bd2 {[%clk 0:00:47]}  Qf5 {[%clk 0:01:00]} 84. Be3 {[%clk 0:00:56]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Sinquefield Cup 2026"]
+[Date "2026.08.10"]
+[Round "1"]
+[White "Sindarov, Javokhir"]
+[Black "Aronian, Levon"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "5400+30"]
+[WhiteFideId "14205483"]
+[BlackFideId "13300474"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2777"]
+[BlackElo "2721"]
+[WhiteTeam "UZB"]
+[BlackTeam "USA"]
+[WhiteClock "0:34:50"]
+[BlackClock "0:30:38"]
+[Variant "Standard"]
+
+1. d4 {[%clk 1:30:58]}  d5 {[%clk 1:30:54]} 2. Nf3 {[%clk 1:31:22]}  Nf6 {[%clk 1:31:09]} 3. g3 {[%clk 1:31:45]}  e6 {[%clk 1:31:29]} 4. Bg2 {[%clk 1:32:10]}  Be7 {[%clk 1:31:52]} 5. O-O {[%clk 1:32:09]}  O-O {[%clk 1:32:15]} 6. Ne5 {[%clk 1:28:49]}  c5 {[%clk 1:31:03]} 7. dxc5 {[%clk 1:27:01]}  Nbd7 {[%clk 1:30:57]} 8. Bf4 {[%clk 1:25:54]}  Nxe5 {[%clk 1:28:22]} 9. Bxe5 {[%clk 1:26:17]}  Nd7 {[%clk 1:28:28]} 10. Bc3 {[%clk 1:25:16]}  Bxc5 {[%clk 1:28:37]} 11. e4 {[%clk 1:21:37]}  dxe4 {[%clk 1:25:35]} 12. Bxe4 {[%clk 1:21:56]}  Nf6 {[%clk 1:25:30]} 13. Bg2 {[%clk 1:17:38]}  e5 {[%clk 1:18:41]} 14. Qxd8 {[%clk 1:13:51]}  Rxd8 {[%clk 1:19:06]} 15. Nd2 {[%clk 1:13:18]}  Bf5 {[%clk 1:07:04]} 16. Nb3 {[%clk 1:04:42]}  Bb6 {[%clk 1:02:13]} 17. Bxe5 {[%clk 1:02:02]}  Ng4 {[%clk 0:53:43]} 18. Bf4 {[%clk 0:39:19]}  Rac8 {[%clk 0:53:58]} 19. c3 {[%clk 0:38:28]}  Bd3 {[%clk 0:54:25]} 20. Bf3 {[%clk 0:31:45]}  h5 {[%clk 0:54:01]} 21. Bxg4 {[%clk 0:27:17]}  hxg4 {[%clk 0:54:27]} 22. Rfe1 {[%clk 0:27:44]}  Bc4 {[%clk 0:54:45]} 23. Be3 {[%clk 0:27:41]}  Rc6 {[%clk 0:44:35]} 24. Nd4 {[%clk 0:26:51]}  Bxd4 {[%clk 0:43:34]} 25. Bxd4 {[%clk 0:26:59]}  Bd5 {[%clk 0:39:15]} 26. Bxa7 {[%clk 0:21:32]}  Ra8 {[%clk 0:39:39]} 27. Re5 {[%clk 0:20:25]}  Be6 {[%clk 0:33:45]} 28. Bd4 {[%clk 0:20:39]}  Rxa2 {[%clk 0:33:42]} 29. Rxa2 {[%clk 0:21:00]}  Bxa2 {[%clk 0:34:09]} 30. Rg5 {[%clk 0:20:52]}  f6 {[%clk 0:07:06]} 31. Rxg4 {[%clk 0:20:40]}  Ra6 {[%clk 0:07:12]} 32. f3 {[%clk 0:11:54]}  Be6 {[%clk 0:03:55]} 33. Re4 {[%clk 0:12:01]}  Bd5 {[%clk 0:03:59]} 34. Rf4 {[%clk 0:12:25]}  Ra1+ {[%clk 0:02:50]} 35. Kg2 {[%clk 0:10:58]}  Rb1 {[%clk 0:02:53]} 36. b4 {[%clk 0:09:43]}  Rb2+ {[%clk 0:02:46]} 37. Bf2 {[%clk 0:10:05]}  b5 {[%clk 0:01:50]} 38. g4 {[%clk 0:10:10]}  Rc2 {[%clk 0:01:54]} 39. g5 {[%clk 0:09:57]}  fxg5 {[%clk 0:01:31]} 40. Rf5 {[%clk 0:10:23]}  Bc4 {[%clk 0:00:41]} 41. Rxg5 {[%clk 0:10:47]}  Bd3 {[%clk 0:25:48]} 42. Rc5 {[%clk 0:39:18]}  Bc4 {[%clk 0:26:05]} 43. Rc8+ {[%clk 0:37:05]}  Kh7 {[%clk 0:26:26]} 44. Rc7 {[%clk 0:37:22]}  Rxc3 {[%clk 0:26:38]} 45. Rxg7+ {[%clk 0:37:37]}  Kxg7 {[%clk 0:27:04]} 46. Bd4+ {[%clk 0:38:03]}  Kf7 {[%clk 0:26:58]} 47. Bxc3 {[%clk 0:38:26]}  Ke6 {[%clk 0:27:19]} 48. Kf2 {[%clk 0:37:55]}  Ba2 {[%clk 0:27:31]} 49. Ke3 {[%clk 0:31:37]}  Kd5 {[%clk 0:27:58]} 50. h4 {[%clk 0:32:00]}  Bb1 {[%clk 0:28:24]} 51. h5 {[%clk 0:32:26]}  Bc2 {[%clk 0:28:50]} 52. Kf4 {[%clk 0:32:52]}  Ke6 {[%clk 0:29:13]} 53. Kg5 {[%clk 0:33:18]}  Bb1 {[%clk 0:29:35]} 54. Kh6 {[%clk 0:33:28]}  Kf7 {[%clk 0:30:00]} 55. Kg5 {[%clk 0:33:55]}  Ke6 {[%clk 0:30:25]} 56. Kh6 {[%clk 0:34:23]}  Kf7 {[%clk 0:30:51]} 57. Kg5 {[%clk 0:34:50]}  Ke6 {[%clk 0:30:38]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Sinquefield Cup 2026"]
+[Date "2026.08.12"]
+[Round "3"]
+[White "Sindarov, Javokhir"]
+[Black "Vachier-Lagrave, Maxime"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "5400+30"]
+[WhiteFideId "14205483"]
+[BlackFideId "623539"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2777"]
+[BlackElo "2713"]
+[WhiteTeam "UZB"]
+[BlackTeam "FRA"]
+[WhiteClock "0:28:03"]
+[BlackClock "0:46:21"]
+[Variant "Standard"]
+
+1. d4 {[%clk 1:30:54]}  d5 {[%clk 1:30:54]} 2. Nf3 {[%clk 1:31:01]}  Nf6 {[%clk 1:31:19]} 3. c4 {[%clk 1:31:24]}  dxc4 {[%clk 1:31:45]} 4. e3 {[%clk 1:31:49]}  e6 {[%clk 1:32:11]} 5. Bxc4 {[%clk 1:32:15]}  c5 {[%clk 1:32:35]} 6. O-O {[%clk 1:32:34]}  a6 {[%clk 1:33:01]} 7. e4 {[%clk 1:31:45]}  b5 {[%clk 1:32:50]} 8. Bd3 {[%clk 1:32:07]}  Bb7 {[%clk 1:28:41]} 9. e5 {[%clk 1:32:28]}  Nd5 {[%clk 1:29:04]} 10. Nc3 {[%clk 1:29:56]}  Nd7 {[%clk 1:27:48]} 11. a4 {[%clk 1:25:25]}  c4 {[%clk 1:17:11]} 12. Bc2 {[%clk 1:24:49]}  b4 {[%clk 1:10:32]} 13. Ne4 {[%clk 1:24:49]}  b3 {[%clk 1:09:31]} 14. Bb1 {[%clk 1:25:09]}  h6 {[%clk 1:09:35]} 15. a5 {[%clk 1:20:12]}  Qc7 {[%clk 0:55:56]} 16. Bd2 {[%clk 1:17:36]}  Rc8 {[%clk 0:55:23]} 17. Qe2 {[%clk 1:16:40]}  Be7 {[%clk 0:54:01]} 18. Rc1 {[%clk 1:14:23]}  Qc6 {[%clk 0:54:06]} 19. Be3 {[%clk 1:01:45]}  O-O {[%clk 0:42:26]} 20. Nfd2 {[%clk 0:44:12]}  c3 {[%clk 0:42:09]} 21. Nxb3 {[%clk 0:44:07]}  f5 {[%clk 0:30:08]} 22. exf6 {[%clk 0:39:51]}  N7xf6 {[%clk 0:30:28]} 23. Nxf6+ {[%clk 0:17:21]}  Rxf6 {[%clk 0:30:10]} 24. Be4 {[%clk 0:17:44]}  Nf4 {[%clk 0:26:46]} 25. Bxf4 {[%clk 0:17:10]}  Qxe4 {[%clk 0:27:13]} 26. Qxe4 {[%clk 0:17:31]}  Bxe4 {[%clk 0:27:38]} 27. Be5 {[%clk 0:09:56]}  Bd5 {[%clk 0:24:14]} 28. Bxf6 {[%clk 0:07:02]}  Bxf6 {[%clk 0:24:41]} 29. Nd2 {[%clk 0:03:40]}  Bg5 {[%clk 0:23:00]} 30. Nf1 {[%clk 0:03:56]}  Bxc1 {[%clk 0:23:23]} 31. Rxc1 {[%clk 0:04:23]}  c2 {[%clk 0:23:44]} 32. f3 {[%clk 0:04:32]}  Rc4 {[%clk 0:20:12]} 33. Ne3 {[%clk 0:04:53]}  Rxd4 {[%clk 0:20:37]} 34. Rxc2 {[%clk 0:05:18]}  Rb4 {[%clk 0:18:51]} 35. Rc5 {[%clk 0:03:47]}  Ba2 {[%clk 0:17:37]} 36. Rc6 {[%clk 0:03:48]}  Rxb2 {[%clk 0:17:43]} 37. Rxa6 {[%clk 0:04:03]}  Re2 {[%clk 0:17:01]} 38. Nf1 {[%clk 0:03:25]}  Bd5 {[%clk 0:15:11]} 39. Ng3 {[%clk 0:03:31]}  Ra2 {[%clk 0:15:20]} 40. Ra7 {[%clk 0:01:16]}  Ra1+ {[%clk 0:15:20]} 41. Kf2 {[%clk 0:00:57]}  Ra2+ {[%clk 0:15:35]} 42. Kg1 {[%clk 0:27:09]}  Ra1+ {[%clk 0:46:01]} 43. Kf2 {[%clk 0:27:36]}  Ra2+ {[%clk 0:46:27]} 44. Kg1 {[%clk 0:28:03]}  Ra1+ {[%clk 0:46:21]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Sinquefield Cup 2026"]
+[Date "2026.08.14"]
+[Round "5"]
+[White "Sindarov, Javokhir"]
+[Black "Sevian, Samuel"]
+[Result "1/2-1/2"]
+[Board "3"]
+[TimeControl "5400+30"]
+[WhiteFideId "14205483"]
+[BlackFideId "2040506"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2777"]
+[BlackElo "2701"]
+[WhiteTeam "UZB"]
+[BlackTeam "USA"]
+[WhiteClock "1:00:15"]
+[BlackClock "0:08:47"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:30:55]}  e5 {[%clk 1:30:44]} 2. Nf3 {[%clk 1:31:18]}  Nc6 {[%clk 1:31:06]} 3. Bb5 {[%clk 1:31:33]}  a6 {[%clk 1:31:12]} 4. Ba4 {[%clk 1:31:53]}  Nf6 {[%clk 1:31:29]} 5. O-O {[%clk 1:32:02]}  Nxe4 {[%clk 1:31:26]} 6. d4 {[%clk 1:32:24]}  b5 {[%clk 1:31:39]} 7. Bb3 {[%clk 1:32:45]}  d5 {[%clk 1:32:03]} 8. dxe5 {[%clk 1:33:03]}  Be6 {[%clk 1:32:28]} 9. Be3 {[%clk 1:33:23]}  Be7 {[%clk 1:32:33]} 10. c3 {[%clk 1:33:45]}  O-O {[%clk 1:32:33]} 11. Nbd2 {[%clk 1:34:06]}  Bg4 {[%clk 1:32:45]} 12. Nxe4 {[%clk 1:34:26]}  dxe4 {[%clk 1:33:09]} 13. Qd5 {[%clk 1:34:51]}  Qxd5 {[%clk 1:33:31]} 14. Bxd5 {[%clk 1:35:15]}  exf3 {[%clk 1:33:53]} 15. Bxc6 {[%clk 1:35:39]}  fxg2 {[%clk 1:34:16]} 16. Rfe1 {[%clk 1:36:05]}  Rad8 {[%clk 1:34:19]} 17. a4 {[%clk 1:36:28]}  b4 {[%clk 1:34:44]} 18. cxb4 {[%clk 1:36:53]}  Bxb4 {[%clk 1:35:08]} 19. Rec1 {[%clk 1:37:18]}  h5 {[%clk 1:17:50]} 20. Bb7 {[%clk 1:36:53]}  a5 {[%clk 1:04:50]} 21. Rxc7 {[%clk 1:37:06]}  Rd7 {[%clk 1:05:15]} 22. Rxd7 {[%clk 1:37:15]}  Bxd7 {[%clk 1:05:43]} 23. Kxg2 {[%clk 1:37:03]}  Re8 {[%clk 1:06:11]} 24. f4 {[%clk 1:32:02]}  Rb8 {[%clk 1:04:25]} 25. Bd5 {[%clk 1:32:22]}  Rc8 {[%clk 1:03:39]} 26. Be4 {[%clk 1:30:52]}  Be7 {[%clk 0:40:28]} 27. Kf3 {[%clk 1:09:11]}  Bg4+ {[%clk 0:17:26]} 28. Kf2 {[%clk 1:02:58]}  Rc4 {[%clk 0:14:55]} 29. Bf3 {[%clk 0:55:35]}  Rc2+ {[%clk 0:09:43]} 30. Kg3 {[%clk 0:55:56]}  Bh4+ {[%clk 0:09:04]} 31. Kxh4 {[%clk 0:56:20]}  Rxh2+ {[%clk 0:09:31]} 32. Kg3 {[%clk 0:55:43]}  Rh3+ {[%clk 0:09:54]} 33. Kg2 {[%clk 0:56:04]}  Rxf3 {[%clk 0:10:19]} 34. Ra3 {[%clk 0:56:27]}  h4 {[%clk 0:10:09]} 35. Bd2 {[%clk 0:55:55]}  h3+ {[%clk 0:05:29]} 36. Kg1 {[%clk 0:56:12]}  Rxa3 {[%clk 0:04:52]} 37. bxa3 {[%clk 0:56:37]}  Bd7 {[%clk 0:05:19]} 38. Kh2 {[%clk 0:57:02]}  Bxa4 {[%clk 0:05:47]} 39. Kxh3 {[%clk 0:57:26]}  Bd7+ {[%clk 0:06:15]} 40. Kh4 {[%clk 0:57:50]}  a4 {[%clk 0:06:43]} 41. Bb4 {[%clk 0:58:14]}  g6 {[%clk 0:07:06]} 42. Kg5 {[%clk 0:58:40]}  Be6 {[%clk 0:07:32]} 43. Bc5 {[%clk 0:59:05]}  Bd7 {[%clk 0:08:00]} 44. Bb4 {[%clk 0:59:29]}  Be6 {[%clk 0:08:28]} 45. Bc5 {[%clk 0:59:51]}  Bd7 {[%clk 0:08:54]} 46. Bb4 {[%clk 1:00:15]}  Be6 {[%clk 0:08:47]} 1/2-1/2
+
+
+
+
+
+[Event "Grand Chess Tour: Sinquefield Cup 2026"]
+[Date "2026.08.16"]
+[Round "6"]
+[White "Sindarov, Javokhir"]
+[Black "Caruana, Fabiano"]
+[Result "1/2-1/2"]
+[Board "4"]
+[TimeControl "5400+30"]
+[WhiteFideId "14205483"]
+[BlackFideId "2020009"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2777"]
+[BlackElo "2792"]
+[WhiteTeam "UZB"]
+[BlackTeam "USA"]
+[WhiteClock "0:14:05"]
+[BlackClock "0:10:07"]
+[Variant "Standard"]
+
+1. d4 {[%clk 1:30:55]}  d5 {[%clk 1:30:55]} 2. c4 {[%clk 1:31:13]}  e6 {[%clk 1:31:20]} 3. Nf3 {[%clk 1:31:29]}  Nf6 {[%clk 1:31:44]} 4. Nc3 {[%clk 1:31:52]}  Bb4 {[%clk 1:32:10]} 5. cxd5 {[%clk 1:32:12]}  exd5 {[%clk 1:32:34]} 6. Bf4 {[%clk 1:32:37]}  Bf5 {[%clk 1:31:35]} 7. e3 {[%clk 1:32:13]}  O-O {[%clk 1:30:29]} 8. Be2 {[%clk 1:29:25]}  c6 {[%clk 1:28:51]} 9. O-O {[%clk 1:29:02]}  Nbd7 {[%clk 1:22:34]} 10. a3 {[%clk 1:26:30]}  Bxc3 {[%clk 1:16:44]} 11. bxc3 {[%clk 1:26:55]}  Ne4 {[%clk 1:17:11]} 12. Rc1 {[%clk 1:21:14]}  b5 {[%clk 1:10:56]} 13. Ne5 {[%clk 1:13:17]}  Nxe5 {[%clk 1:10:27]} 14. Bxe5 {[%clk 1:13:41]}  Nd6 {[%clk 1:03:07]} 15. a4 {[%clk 1:05:42]}  Nc4 {[%clk 1:00:15]} 16. axb5 {[%clk 1:03:37]}  cxb5 {[%clk 1:00:34]} 17. Bxc4 {[%clk 1:04:01]}  bxc4 {[%clk 0:58:39]} 18. Ra1 {[%clk 1:03:14]}  a5 {[%clk 0:58:08]} 19. Qa4 {[%clk 0:58:46]}  Qb6 {[%clk 0:54:20]} 20. Ra2 {[%clk 0:46:27]}  f6 {[%clk 0:52:25]} 21. Bg3 {[%clk 0:46:07]}  Rf7 {[%clk 0:52:04]} 22. f3 {[%clk 0:41:31]}  Bd3 {[%clk 0:40:34]} 23. Re1 {[%clk 0:40:52]}  Re7 {[%clk 0:33:09]} 24. Qa3 {[%clk 0:38:38]}  Re6 {[%clk 0:23:45]} 25. Qc5 {[%clk 0:32:05]}  Qxc5 {[%clk 0:24:02]} 26. dxc5 {[%clk 0:32:31]}  Rc6 {[%clk 0:23:40]} 27. Bd6 {[%clk 0:32:55]}  a4 {[%clk 0:24:06]} 28. Rea1 {[%clk 0:32:53]}  Rca6 {[%clk 0:24:32]} 29. Ra3 {[%clk 0:33:08]}  Kf7 {[%clk 0:11:43]} 30. R1a2 {[%clk 0:33:25]}  Ke6 {[%clk 0:10:16]} 31. Rb2 {[%clk 0:33:47]}  Bg6 {[%clk 0:10:39]} 32. Kf2 {[%clk 0:22:00]}  Be8 {[%clk 0:10:19]} 33. Ke2 {[%clk 0:21:59]}  Bc6 {[%clk 0:10:16]} 34. Kd2 {[%clk 0:22:16]}  Ra5 {[%clk 0:09:33]} 35. Rb4 {[%clk 0:20:39]}  Rb5 {[%clk 0:09:36]} 36. Raxa4 {[%clk 0:11:33]}  Rxa4 {[%clk 0:08:00]} 37. Rxa4 {[%clk 0:11:58]}  Rxc5 {[%clk 0:08:24]} 38. Bxc5 {[%clk 0:12:24]}  Bxa4 {[%clk 0:08:52]} 39. Bb4 {[%clk 0:12:47]}  Be8 {[%clk 0:09:18]} 40. Bc5 {[%clk 0:13:13]}  Ba4 {[%clk 0:09:46]} 41. Bb4 {[%clk 0:13:38]}  Be8 {[%clk 0:10:14]} 42. Bc5 {[%clk 0:14:05]}  Ba4 {[%clk 0:10:07]} 1/2-1/2
+
+
+
+
+
+[Event "Main Event"]
+[Date "2026.09.07"]
+[Round "11"]
+[White "Sindarov, Javokhir"]
+[Black "Carlsen, Magnus"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "40/1200+0:0+2"]
+[WhiteFideId "14205483"]
+[BlackFideId "1503014"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2732"]
+[BlackElo "2803"]
+[WhiteTeam "FYERS American Gambits"]
+[BlackTeam "Alpine APL Pipers"]
+[WhiteClock "0:00:10"]
+[BlackClock "0:00:12"]
+[Variant "Standard"]
+
+1. e4 {[%clk 0:19:59]}  c5 {[%clk 0:19:58]} 2. Nf3 {[%clk 0:19:57]}  Nc6 {[%clk 0:19:56]} 3. Bb5 {[%clk 0:19:55]}  f6 {[%clk 0:19:52]} 4. O-O {[%clk 0:19:01]}  a6 {[%clk 0:19:51]} 5. Bxc6 {[%clk 0:18:43]}  dxc6 {[%clk 0:19:49]} 6. a4 {[%clk 0:18:15]}  e5 {[%clk 0:18:51]} 7. a5 {[%clk 0:17:58]}  c4 {[%clk 0:18:08]} 8. d4 {[%clk 0:16:55]}  cxd3 {[%clk 0:18:03]} 9. cxd3 {[%clk 0:16:54]}  Ne7 {[%clk 0:13:36]} 10. Be3 {[%clk 0:16:04]}  Ng6 {[%clk 0:13:33]} 11. Qb3 {[%clk 0:15:53]}  Qe7 {[%clk 0:11:52]} 12. d4 {[%clk 0:15:48]}  exd4 {[%clk 0:11:07]} 13. Nxd4 {[%clk 0:15:35]}  c5 {[%clk 0:10:07]} 14. Nf3 {[%clk 0:13:59]}  Qxe4 {[%clk 0:09:06]} 15. Nc3 {[%clk 0:09:50]}  Be6 {[%clk 0:07:54]} 16. Qb6 {[%clk 0:08:44]}  Qc6 {[%clk 0:07:51]} 17. Qxc6+ {[%clk 0:08:43]}  bxc6 {[%clk 0:07:49]} 18. Na4 {[%clk 0:08:42]}  c4 {[%clk 0:04:21]} 19. Rfc1 {[%clk 0:07:41]}  Rb8 {[%clk 0:04:05]} 20. Nb6 {[%clk 0:07:33]}  c5 {[%clk 0:02:56]} 21. Nd2 {[%clk 0:03:34]}  Ne5 {[%clk 0:02:52]} 22. Bf4 {[%clk 0:03:33]}  Bd6 {[%clk 0:02:30]} 23. Ne4 {[%clk 0:03:32]}  Be7 {[%clk 0:02:08]} 24. Bxe5 {[%clk 0:02:21]}  fxe5 {[%clk 0:02:06]} 25. Re1 {[%clk 0:02:20]}  O-O {[%clk 0:01:21]} 26. Nd2 {[%clk 0:02:19]}  Bf6 {[%clk 0:01:15]} 27. Re2 {[%clk 0:01:22]}  Rfd8 {[%clk 0:01:06]} 28. Ndxc4 {[%clk 0:01:16]}  e4 {[%clk 0:01:01]} 29. h3 {[%clk 0:01:06]}  Rd4 {[%clk 0:00:50]} 30. Rc1 {[%clk 0:01:04]}  Rbd8 {[%clk 0:00:48]} 31. Ne3 {[%clk 0:00:58]}  Be7 {[%clk 0:00:39]} 32. Nbc4 {[%clk 0:00:42]}  h5 {[%clk 0:00:38]} 33. Ne5 {[%clk 0:00:35]}  Rd2 {[%clk 0:00:32]} 34. Rc2 {[%clk 0:00:34]}  Rxe2 {[%clk 0:00:30]} 35. Rxe2 {[%clk 0:00:34]}  Bf6 {[%clk 0:00:29]} 36. N5c4 {[%clk 0:00:30]}  Rd3 {[%clk 0:00:26]} 37. Rc2 {[%clk 0:00:26]}  Bd4 {[%clk 0:00:24]} 38. Kf1 {[%clk 0:00:20]}  Rb3 {[%clk 0:00:23]} 39. Ke2 {[%clk 0:00:16]}  Bd7 {[%clk 0:00:16]} 40. Nd2 {[%clk 0:00:12]}  Bb5+ {[%clk 0:00:15]} 41. Kd1 {[%clk 0:00:09]}  Rxb2 {[%clk 0:00:15]} 42. Rxb2 {[%clk 0:00:11]}  Bxb2 {[%clk 0:00:16]} 43. Nxe4 {[%clk 0:00:12]}  Ba3 {[%clk 0:00:14]} 44. Nd5 {[%clk 0:00:05]}  Ba4+ {[%clk 0:00:12]} 45. Kd2 {[%clk 0:00:06]}  Kf7 {[%clk 0:00:12]} 46. Ng5+ {[%clk 0:00:06]}  Kg6 {[%clk 0:00:11]} 47. f4 {[%clk 0:00:06]}  Bb5 {[%clk 0:00:11]} 48. g4 {[%clk 0:00:06]}  hxg4 {[%clk 0:00:10]} 49. hxg4 {[%clk 0:00:07]}  c4 {[%clk 0:00:11]} 50. Nf3 {[%clk 0:00:06]}  Bd6 {[%clk 0:00:10]} 51. Ne5+ {[%clk 0:00:06]}  Kh7 {[%clk 0:00:10]} 52. Kc3 {[%clk 0:00:06]}  g5 {[%clk 0:00:09]} 53. Nxc4 {[%clk 0:00:05]}  Bxc4 {[%clk 0:00:10]} 54. Kxc4 {[%clk 0:00:06]}  gxf4 {[%clk 0:00:10]} 55. Kd3 {[%clk 0:00:07]}  Kh6 {[%clk 0:00:11]} 56. Ke4 {[%clk 0:00:09]}  Kg5 {[%clk 0:00:12]} 57. Kf3 {[%clk 0:00:10]} 1/2-1/2
+
+
+
+
+
+[Event "Main Event"]
+[Date "2026.09.08"]
+[Round "14"]
+[White "Sindarov, Javokhir"]
+[Black "Vachier-Lagrave, Maxime"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "40/1200+0:0+2"]
+[WhiteFideId "14205483"]
+[BlackFideId "623539"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2732"]
+[BlackElo "2706"]
+[WhiteTeam "FYERS American Gambits"]
+[BlackTeam "CheQ Mumba Masters"]
+[WhiteClock "0:00:06"]
+[BlackClock "0:01:24"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:19:58]}  Nf6 {[%clk 0:19:56]} 2. Nf3 {[%clk 0:19:56]}  c5 {[%clk 0:19:55]} 3. g3 {[%clk 0:19:31]}  g6 {[%clk 0:19:26]} 4. Bg2 {[%clk 0:19:25]}  Bg7 {[%clk 0:19:25]} 5. Nc3 {[%clk 0:19:23]}  O-O {[%clk 0:19:16]} 6. O-O {[%clk 0:17:44]}  d5 {[%clk 0:19:14]} 7. cxd5 {[%clk 0:17:32]}  Nxd5 {[%clk 0:19:13]} 8. Qa4 {[%clk 0:16:28]}  e6 {[%clk 0:16:20]} 9. d3 {[%clk 0:15:56]}  Nc6 {[%clk 0:15:01]} 10. Bd2 {[%clk 0:15:04]}  Re8 {[%clk 0:14:10]} 11. Ne4 {[%clk 0:13:53]}  Qe7 {[%clk 0:11:56]} 12. Qb5 {[%clk 0:12:42]}  Nd4 {[%clk 0:10:45]} 13. Nxd4 {[%clk 0:12:31]}  cxd4 {[%clk 0:10:44]} 14. Bg5 {[%clk 0:09:45]}  f6 {[%clk 0:10:25]} 15. Bd2 {[%clk 0:09:38]}  b6 {[%clk 0:09:30]} 16. Rac1 {[%clk 0:08:55]}  Bb7 {[%clk 0:09:17]} 17. Rc2 {[%clk 0:08:42]}  h6 {[%clk 0:08:30]} 18. Rfc1 {[%clk 0:05:48]}  f5 {[%clk 0:08:13]} 19. Be1 {[%clk 0:05:47]}  Rad8 {[%clk 0:07:07]} 20. Nd2 {[%clk 0:05:35]}  e5 {[%clk 0:06:56]} 21. a4 {[%clk 0:05:34]}  Kh7 {[%clk 0:06:48]} 22. Qb3 {[%clk 0:04:49]}  Rd7 {[%clk 0:06:42]} 23. a5 {[%clk 0:03:41]}  Nb4 {[%clk 0:05:22]} 24. Bxb7 {[%clk 0:03:38]}  Nxc2 {[%clk 0:05:20]} 25. Bc6 {[%clk 0:03:36]}  Nxe1 {[%clk 0:05:18]} 26. Rxe1 {[%clk 0:03:33]}  bxa5 {[%clk 0:05:11]} 27. Qa4 {[%clk 0:03:27]}  Rdd8 {[%clk 0:04:52]} 28. Bxe8 {[%clk 0:03:22]}  Rxe8 {[%clk 0:04:51]} 29. Nc4 {[%clk 0:02:56]}  e4 {[%clk 0:04:27]} 30. Ra1 {[%clk 0:02:42]}  exd3 {[%clk 0:04:05]} 31. exd3 {[%clk 0:02:41]}  f4 {[%clk 0:04:04]} 32. Nd6 {[%clk 0:01:44]}  Rb8 {[%clk 0:03:51]} 33. Ne4 {[%clk 0:01:36]}  Rxb2 {[%clk 0:03:02]} 34. Qxa5 {[%clk 0:01:35]}  fxg3 {[%clk 0:03:00]} 35. hxg3 {[%clk 0:01:25]}  Rb7 {[%clk 0:02:58]} 36. Kg2 {[%clk 0:01:11]}  Qe5 {[%clk 0:02:55]} 37. Qa6 {[%clk 0:01:05]}  Re7 {[%clk 0:02:42]} 38. Rc1 {[%clk 0:00:49]}  Qd5 {[%clk 0:02:34]} 39. Rc5 {[%clk 0:00:44]}  Qb7 {[%clk 0:02:32]} 40. Qc4 {[%clk 0:00:35]}  Qd7 {[%clk 0:02:01]} 41. Rc6 {[%clk 0:00:25]}  Qf5 {[%clk 0:01:45]} 42. Rc5 {[%clk 0:00:16]}  Qd7 {[%clk 0:01:39]} 43. Rc8 {[%clk 0:00:16]}  Qe6 {[%clk 0:01:40]} 44. Qxe6 {[%clk 0:00:07]}  Rxe6 {[%clk 0:01:41]} 45. Rc7 {[%clk 0:00:08]}  a6 {[%clk 0:01:42]} 46. f4 {[%clk 0:00:08]}  Kg8 {[%clk 0:01:38]} 47. g4 {[%clk 0:00:09]}  Rb6 {[%clk 0:01:39]} 48. Kf3 {[%clk 0:00:05]}  Rb1 {[%clk 0:01:26]} 49. Rc8+ {[%clk 0:00:05]}  Kf7 {[%clk 0:01:24]} 50. Rc7+ {[%clk 0:00:06]}  Kg8 {[%clk 0:01:26]} 51. Nc5 {[%clk 0:00:07]}  Re1 {[%clk 0:01:23]} 52. Rc8+ {[%clk 0:00:05]}  Kf7 {[%clk 0:01:23]} 53. Rc7+ {[%clk 0:00:06]}  Kg8 {[%clk 0:01:24]} 54. Rc8+ {[%clk 0:00:06]}  Kf7 {[%clk 0:01:24]} 55. Rc7+ {[%clk 0:00:06]} 1/2-1/2
+
+
+
+
+
+[Event "Main Event"]
+[Date "2026.09.13"]
+[Round "32"]
+[White "Sindarov, Javokhir"]
+[Black "Vachier-Lagrave, Maxime"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "40/1200+0:0+2"]
+[WhiteFideId "14205483"]
+[BlackFideId "623539"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2732"]
+[BlackElo "2706"]
+[WhiteTeam "FYERS American Gambits"]
+[BlackTeam "CheQ Mumba Masters"]
+[WhiteClock "0:05:28"]
+[BlackClock "0:10:39"]
+[Variant "Standard"]
+
+1. c4 {[%clk 0:19:59]}  e5 {[%clk 0:19:58]} 2. g3 {[%clk 0:19:57]}  Nf6 {[%clk 0:19:42]} 3. Bg2 {[%clk 0:19:55]}  c6 {[%clk 0:19:33]} 4. Nf3 {[%clk 0:19:49]}  e4 {[%clk 0:18:37]} 5. Nd4 {[%clk 0:19:47]}  d5 {[%clk 0:18:23]} 6. d3 {[%clk 0:18:08]}  Bc5 {[%clk 0:17:56]} 7. Nb3 {[%clk 0:17:10]}  Bb4+ {[%clk 0:17:55]} 8. Bd2 {[%clk 0:16:06]}  Bxd2+ {[%clk 0:17:51]} 9. Qxd2 {[%clk 0:16:03]}  dxc4 {[%clk 0:16:58]} 10. dxc4 {[%clk 0:15:59]}  O-O {[%clk 0:16:38]} 11. O-O {[%clk 0:15:08]}  Na6 {[%clk 0:15:36]} 12. Nc3 {[%clk 0:13:24]}  Be6 {[%clk 0:14:07]} 13. Nxe4 {[%clk 0:13:00]}  Bxc4 {[%clk 0:14:06]} 14. Qc2 {[%clk 0:12:56]}  Bxb3 {[%clk 0:13:58]} 15. Nxf6+ {[%clk 0:12:28]}  Qxf6 {[%clk 0:13:56]} 16. Qxb3 {[%clk 0:12:26]}  Qe7 {[%clk 0:13:39]} 17. Rfd1 {[%clk 0:11:29]}  Rad8 {[%clk 0:13:15]} 18. Bf3 {[%clk 0:11:25]}  Qb4 {[%clk 0:12:58]} 19. Qe3 {[%clk 0:09:56]}  Qc5 {[%clk 0:12:34]} 20. Qf4 {[%clk 0:09:49]}  Qb4 {[%clk 0:11:33]} 21. Qe3 {[%clk 0:09:32]}  Qc5 {[%clk 0:11:27]} 22. Qb3 {[%clk 0:07:22]}  Qb4 {[%clk 0:11:16]} 23. Qe3 {[%clk 0:05:28]}  Qc5 {[%clk 0:10:39]} 1/2-1/2
+
+
+
+
+
+[Event "2026 FIDE World Chess Championship"]
+[Date "2026.11.24"]
+[Round "1"]
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Result "1/2-1/2"]
+[Board "1"]
+[TimeControl "40/7200+0:1800+30"]
+[WhiteFideId "14205483"]
+[BlackFideId "46616543"]
+[WhiteTitle "GM"]
+[BlackTitle "GM"]
+[WhiteElo "2782"]
+[BlackElo "2710"]
+[WhiteTeam "UZB"]
+[BlackTeam "IND"]
+[WhiteClock "0:15:51"]
+[BlackClock "0:06:32"]
+[Variant "Standard"]
+
+1. e4 {[%clk 1:59:50]}  e5 {[%clk 1:59:52]} 2. Nf3 {[%clk 1:59:37]}  Nc6 {[%clk 1:59:28]} 3. Bb5 {[%clk 1:59:20]}  Nf6 {[%clk 1:58:44]} 4. O-O {[%clk 1:58:09]}  Nxe4 {[%clk 1:59:29]} 5. d4 {[%clk 1:57:50]}  Nd6 {[%clk 1:59:20]} 6. Bxc6 {[%clk 1:57:44]}  dxc6 {[%clk 1:59:12]} 7. dxe5 {[%clk 1:57:38]}  Nf5 {[%clk 1:59:05]} 8. Qxd8+ {[%clk 1:57:29]}  Kxd8 {[%clk 1:59:02]} 9. Rd1+ {[%clk 1:56:23]}  Ke8 {[%clk 1:57:37]} 10. Nc3 {[%clk 1:53:28]}  Ne7 {[%clk 1:56:55]} 11. h3 {[%clk 1:46:37]}  Ng6 {[%clk 1:56:20]} 12. Be3 {[%clk 1:35:11]}  Be7 {[%clk 1:53:22]} 13. Ne4 {[%clk 1:19:38]}  Bd7 {[%clk 1:30:29]} 14. c4 {[%clk 1:17:01]}  a5 {[%clk 1:21:59]} 15. Rd2 {[%clk 1:07:54]}  a4 {[%clk 1:18:19]} 16. Rad1 {[%clk 1:05:50]}  Be6 {[%clk 1:16:24]} 17. b3 {[%clk 0:30:02]}  Bb4 {[%clk 1:13:52]} 18. Re2 {[%clk 0:24:28]}  h6 {[%clk 0:55:22]} 19. Ng3 {[%clk 0:17:18]}  c5 {[%clk 0:54:07]} 20. Nh5 {[%clk 0:17:14]}  Rg8 {[%clk 0:45:32]} 21. g4 {[%clk 0:16:43]}  Ke7 {[%clk 0:26:27]} 22. Ne1 {[%clk 0:16:00]}  axb3 {[%clk 0:26:08]} 23. axb3 {[%clk 0:11:30]}  Nxe5 {[%clk 0:25:48]} 24. f4 {[%clk 0:10:48]}  g6 {[%clk 0:25:41]} 25. Ng3 {[%clk 0:09:55]}  Nc6 {[%clk 0:24:46]} 26. f5 {[%clk 0:25:48]}  gxf5 {[%clk 0:09:20]} 27. Nxf5+ {[%clk 0:25:03]}  Kf6 {[%clk 0:05:19]} 28. Rf2 {[%clk 0:20:12]}  Rgd8 {[%clk 0:04:38]} 29. Nd3 {[%clk 0:19:12]}  Bxf5 {[%clk 0:07:13]} 30. Rxf5+ {[%clk 0:19:02]}  Kg7 {[%clk 0:07:09]} 31. Rh5 {[%clk 0:17:48]}  Bc3 {[%clk 0:05:16]} 32. Bxh6+ {[%clk 0:17:40]}  Kg8 {[%clk 0:04:49]} 33. Rg5+ {[%clk 0:16:54]}  Kh7 {[%clk 0:04:42]} 34. Rh5 {[%clk 0:16:33]}  Kg8 {[%clk 0:04:23]} 35. Rg5+ {[%clk 0:16:22]}  Kh7 {[%clk 0:04:44]} 36. Rh5 {[%clk 0:16:16]}  Kg8 {[%clk 0:04:38]} 37. Rg5+ {[%clk 0:16:03]}  Kh7 {[%clk 0:06:38]} 38. Rh5 {[%clk 0:15:51]}  Kg8 {[%clk 0:06:32]} 1/2-1/2
