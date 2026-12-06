@@ -834,13 +834,10 @@ string path = Path.Combine(
 
 
 
-////string modelPath = @"C:\Users\troum\source\repos\ConsoleApp13\Models\SindarovModel.zip";
-////ModelTrainer.TrainSindarovModel(modelPath); 
 
 
 
-dataCleaner dc = new dataCleaner();
-dc.LoadSindarovRows();
+
 
 
 var SindarovRow = dataCleaner._SindarovRows;
@@ -850,13 +847,50 @@ var DifferentTournment = SindarovRow
 
 
 
-foreach (var row in DifferentTournment)
+//foreach (var row in DifferentTournment)
+//{
+//    Console.WriteLine(row);
+//}
+
+dataCleaner dc = new dataCleaner();
+dc.LoadSindarovRows();
+dc.CleanSindarovData();
+dc.ParseSindarovCleanedData();
+
+string modelPath = @"C:\Users\troum\source\repos\ChessPrediction\ChessPrediction\Models\SindarovModel.zip";
+
+// Entraîner (à faire une fois)
+ModelTrainer.TrainSindarovModel(modelPath);
+
+
+Console.WriteLine("Traniner Has Finihsed Let's Predict ");
+// Prédire
+var predictor = new MovePredictor(modelPath);
+
+var situation = new MoveData
 {
-    Console.WriteLine(row);
-}
+    GameId = "",
+    IsWhite = true,
+    IsBlack = false,
+    Elo = 2750,
+    OpponentElo = 2700,
+    CurrentGame = "e2e4 e7e5 g1f3",
+    IsWhiteTour = true,
+    IsBlackTour = false,
+    IsPlayingAgainstSearchedOpponent = false,
+    Tournament = "Tata Steel",
+    DateOfTournament = "2026-01-15",
+    MoveNumber = 3,
+    HasInClock = 5400,
+    OpponentHasInClock = 5400,
+    OriginalClockTime = 5400,
+    IncrementalTime = 30,
+    MovePlayed = ""
+};
 
-
-
+Console.WriteLine($"Meilleur coup : {predictor.PredictBest(situation)}");
+foreach (var (coup, p) in predictor.PredictTop(situation, 3))
+    Console.WriteLine($"{coup} : {p:P1}");
 
 
 

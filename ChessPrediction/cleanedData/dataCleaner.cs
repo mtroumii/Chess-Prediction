@@ -1068,14 +1068,14 @@ namespace ConsoleApp13.cleanedData
                 //}
 
 
-
-
+                
                 foreach(var (gameId , fullGame) in blackParts )
                 {
                      for(int i  = 1; i < fullGame.Count; i+=2)
                     {
                         writer.WriteLine(fullGame[i].ToRecord());
                     }
+                     break;
                 }
 
 
@@ -1088,6 +1088,7 @@ namespace ConsoleApp13.cleanedData
                     {
                         writer.WriteLine(fullGame[i].ToRecord());
                     }
+                    break; 
                 }
 
 

@@ -9,7 +9,10 @@ namespace ConsoleApp13
 {
     public class MovePrediction
     {
-        [ColumnName("PredictedLabel")] public string PredictedMove { get; set; }
+        // Colonne créée par MapKeyToValue("PredictedMove", "PredictedLabel")
+        [ColumnName("PredictedMove")]
+        public string PredictedMove { get; set; }
+
         public float[] Score { get; set; }
     }
 }
